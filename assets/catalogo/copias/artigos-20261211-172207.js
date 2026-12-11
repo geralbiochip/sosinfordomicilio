@@ -1,0 +1,280 @@
+// Ficheiro gerado pelo Gestor do Catálogo. Não editar à mão.
+window.CATALOGO_ARTIGOS=[
+ {
+  "ref": "INF-013",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "TCP/IP: Tutorial e Técnico - (IBM / Makron Books) - Redes e Informática",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "livro técnico de referência sobre redes de computadores: TCP/IP: Tutorial e Técnico, publicado pela Makron Books em parceria com a IBM. Excelente manual de consulta e estudo para estudantes de Engenharia Informática, Redes ou profissionais de sistemas.",
+   "Temas abordados:",
+   "• Arquitetura e protocolos TCP/IP",
+   "• Tecnologias emergentes e padrões (incluindo IPv6)",
+   "• Segurança na Internet e escalabilidade de servidores",
+   "• Multimédia, multicasting e protocolos de qualidade de serviço (QoS)",
+   "Detalhes do livro:",
+   "• Autores: Martin W. Murhammer, Orcun Atakan, Stefan Bretz, Larry R. Pugh, Kazunari Suzuki, David H. Wood",
+   "• Editora: Makron Books / IBM (2000)",
+   "• Idioma: Português",
+   "• Páginas: 690 páginas",
+   "• ISBN-13: 978-8534611886",
+   "• Estado: Bom estado de conservação."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-013-1-y267mc.webp"
+  ]
+ },
+ {
+  "ref": "INF-012",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "\"Wireless Java Programming with J2ME\" (Edição Coreana / SAMS) - Programação",
+  "resumo": "",
+  "preco": 5,
+  "disp": "disponivel",
+  "specs": [
+   "Livro técnico clássico de programação mobile: Wireless Java Programming with J2ME  edição publicada pela Information Publishing Group em parceria com a editora SAMS (2001).",
+   "Nota importante: O texto explicativo do livro encontra-se em coreano, mantendo os exemplos de código e termos técnicos em inglês. Ideal para colecionadores de informática retro, curiosidade ou estudantes de coreano.",
+   "• Autores: Yu Feng e Dr. Jun Zhu",
+   "• Editora: Information Publishing Group / SAMS (2001)",
+   "• Idioma: Coreano (código em Inglês)",
+   "• ISBN-13: 978-8976278623",
+   "• Estado: Bom estado de conservação."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-012-1-fwshc3.webp"
+  ]
+ },
+ {
+  "ref": "INF-011",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "\"Wireless Java Programming with J2ME\" (Edição Coreana / SAMS) - Programação",
+  "resumo": "",
+  "preco": 8,
+  "disp": "disponivel",
+  "specs": [
+   "livro técnico de programação web em Java: Pro JSP (3rd Edition), da editora Apress (coleção The Expert's Voice). Abrange especificações JSP 2.0, Servlet 2.4, JSTL, Struts e Hibernate.",
+   "• Autores: Simon Brown, Sam Dalton, Dan Jepp, Dave Johnson, Sing Li, Matt Raible",
+   "• Idioma: Inglês",
+   "• ISBN-13: 978-1590592250",
+   "• Estado: Bom estado de conservação"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-011-1-5kk2ez.webp"
+  ]
+ },
+ {
+  "ref": "INF-010",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "Advanced Techniques for Java Developers – Revised Edition (Wiley, 1999)",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "Livro Advanced Techniques for Java Developers (Revised Edition), de Daniel J. Berg e J. Steven Fritzinger, publicado pela Wiley em 1999. Está em inglês e tem cerca de 500 páginas. ISBN-10: 0471327182 / ISBN-13: 978-0471327189.",
+   "A edição revista cobre a plataforma Java 2. Trata de redes e I/O, JavaBeans e Enterprise JavaBeans, servlets, threads, segurança, JNI e JDBC. É uma boa peça para colecionadores, fãs de informática retro e quem gosta de ver como se programava em Java no final dos anos 90.",
+   "Estado: bom estado"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-010-1-0t6x4r.webp"
+  ]
+ },
+ {
+  "ref": "INF-009",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "Linux System Administration – Carling, Degler & Dennis (New Riders, 1999)",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "Livro Linux System Administration, de M. Carling, Stephen Degler e James Dennis, com prefácio de Eric S. Raymond. É a 1.ª edição, de 1999, publicada pela New Riders (Sams Publishing). Está em inglês e tem cerca de 368 páginas. ISBN-10: 1562059343 / ISBN-13: 978-1562059347.",
+   "Cobre a administração de sistemas Linux: instalação, configuração, utilizadores, redes e manutenção do dia a dia. É uma boa peça para colecionadores, fãs de informática retro e quem gosta de ver como era o Linux no final dos anos 90.",
+   "Estado: bom estado"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-009-1-o3s8wf.webp"
+  ]
+ },
+ {
+  "ref": "INF-008",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "Special Edition Using ISDN (2.ª edição) – James Y. Bryce – Que, 1996",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "o livro Special Edition Using ISDN, 2.ª edição, de James Y. Bryce, publicado pela Que. Está em inglês.",
+   "É uma referência completa sobre RDIS (ISDN). Explica os conceitos e a terminologia, os tipos de serviços e equipamentos, e como ligar o Windows 95 e o Windows NT a uma rede RDIS. Trata ainda do acesso à Internet e a serviços online em casa ou em pequenas empresas.",
+   "É uma boa peça para quem gosta de informática retro, para colecionadores ou para quem estuda a história das telecomunicações.",
+   "Estado: bom estado"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-008-1-tikpcs.webp"
+  ]
+ },
+ {
+  "ref": "INF-007",
+  "cat": "smartwatches",
+  "estado": "usado",
+  "titulo": "Samsung Galaxy Watch 46mm (SM-R800) — com caixa e bracelete extra",
+  "resumo": "",
+  "preco": 65,
+  "disp": "disponivel",
+  "specs": [
+   "Livro de Informática - Using ISDN - Special Edition - The most Complete reference"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-007-1-yjy0ka.webp",
+   "assets/catalogo/inf-007-2-ypmk9z.webp"
+  ]
+ },
+ {
+  "ref": "INF-006",
+  "cat": "hifi",
+  "estado": "usado",
+  "titulo": "Placa Principal / Motherboard TV Samsung UE55KU6400 (BN41-02528A)",
+  "resumo": "",
+  "preco": 50,
+  "disp": "disponivel",
+  "specs": [
+   "Placa principal (main board / motherboard) original retirada de televisão Samsung modelo UE55KU6400.",
+   "Placa 100% funcional e testada (retirada de equipamento com o painel/ecrã partido). Ideal para reparação de TVs com avarias de imagem, som, portas HDMI ou que não ligam.",
+   "• Modelo de TV compatível: Samsung UE55KU6400 (e variantes da série KU6400 / KU6500 com a mesma referência)",
+   "• Ligações: 3x HDMI, 2x USB, Ótica, Ethernet (LAN), Antena/Satélite"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-006-1-9lzjsq.webp",
+   "assets/catalogo/inf-006-2-yv2vyl.webp"
+  ]
+ },
+ {
+  "ref": "INF-005",
+  "cat": "hifi",
+  "estado": "usado",
+  "titulo": "Placa Fonte de Alimentação TV Samsung BN44-00876A / L55E6_KSM",
+  "resumo": "",
+  "preco": 45,
+  "disp": "disponivel",
+  "specs": [
+   "Placa de fonte de alimentação (Power Supply Board) original retirada de televisão Samsung modelo UE55KU6400.",
+   "Placa 100% funcional e testada (retirada de TV com o ecrã partido). Ideal para reparar televisores Samsung que não ligam, não dão sinal de stand-by ou têm problemas de retro iluminação (LEDs).",
+   "Referências da placa (visíveis na etiqueta):",
+   "• Referência PCB / Modelo: L55E6_KSM / PSLF171S08A",
+   "• Modelos de TV compatíveis: Samsung UE55KU6400, UE55KU6500, UE55MU6405, UE55MU6505, UE49KU6400, entre outros das séries KU6400 / KU6500 / MU6400 / MU6500 que utilizem esta mesma referência.",
+   "Entrega e envio:",
+   "• Entrego em mão na zona de Parede / Carcavelos / Cascais / Oeiras.",
+   "• Possibilidade de envio por correio registado (bem acondicionada em plástico bolha/proteção antiestática) com portes a cargo do comprador.",
+   "(Nota: Também tenho disponível a placa principal / motherboard da mesma TV)."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-005-1-w68mim.webp",
+   "assets/catalogo/inf-005-2-la8pvd.webp"
+  ]
+ },
+ {
+  "ref": "INF-004",
+  "cat": "impressoras",
+  "estado": "usado",
+  "titulo": "Impressora Laser a Cores Wi-Fi Samsung Xpress C410W",
+  "resumo": "",
+  "preco": 35,
+  "disp": "disponivel",
+  "specs": [
+   "Impressora laser a cores Samsung Xpress C410W, compacta, silenciosa e ideal para casa ou pequeno escritório. Por ser a laser (toner), a tinta não seca mesmo que passe muito tempo sem imprimir.",
+   "Nota importante: A impressora encontra-se em bom estado estético e a funcionar perfeitamente a nível mecânico/eletrónico, mas necessita de substituição de toners (motivo pelo qual está a este preço acessível).",
+   "Características principais:",
+   "• Tecnologia: Impressão Laser a Cores e a Preto (alta nitidez até 2400 x 600 dpi)",
+   "• Conectividade: Wi-Fi integrado, configuração rápida com botão WPS, NFC (impressão direta encostando o telemóvel) e porta USB",
+   "• Compatibilidade: Impressão fácil a partir de PC (Windows/Mac) ou smartphone/tablet (Android e iOS)",
+   "• Formato compacto: Ocupa pouco espaço na secretária (38,2 x 30,9 x 21,1 cm | cerca de 9,8 kg)",
+   "• Funções extra: Botão Eco dedicado para poupança de toner e energia",
+   "O que está incluído e entrega:",
+   "• Impressora Samsung Xpress C410W e cabo de alimentação."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-004-1-v14au5.webp"
+  ]
+ },
+ {
+  "ref": "INF-003",
+  "cat": "hifi",
+  "estado": "usado",
+  "titulo": "Amplificador Integrado Estéreo Nakamichi Amplifier 1 (Hi-Fi)",
+  "resumo": "",
+  "preco": 480,
+  "disp": "disponivel",
+  "specs": [
+   "Amplificador integrado estéreo Nakamichi Amplifier 1, modelo de referência da marca japonesa com tecnologia Harmonic Time Alignment e excelente construção (15 kg).",
+   "Equipamento muito potente, dinâmico e com ótimo controlo de graves, ideal para quem procura qualidade de som Hi-Fi genuína. Inclui andar de Phono integrado de alta qualidade para gira-discos (compatível com células MM e MC).",
+   "Características principais:",
+   "• Potência: 80 W por canal a 8 Ω (potência dinâmica de 180 W a 4 Ω)",
+   "• Entradas: Phono (MM / MC), CD, Tuner, Aux, Tape 1 e Tape 2",
+   "• Saídas: Suporta dois pares de colunas (A / B ou A+B), saída para auscultadores e Pre-Out",
+   "• Funcionalidades extra: Modo CD Direct, controlos de tonalidade (Bass / Treble / Balance) e Audio Mute",
+   "• Dimensões e peso: 430 x 125 x 360 mm | 15 kg",
+   "• Voltagem: 230V (versão europeia)",
+   "Estado e condições:",
+   "• Em muito bom estado estético e a funcionar perfeitamente em todos os canais."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-003-1-76swj8.webp",
+   "assets/catalogo/inf-003-2-xmuyji.webp",
+   "assets/catalogo/inf-003-3-xrko9x.webp",
+   "assets/catalogo/inf-003-4-wtp8hf.webp",
+   "assets/catalogo/inf-003-5-3bjyhd.webp",
+   "assets/catalogo/inf-003-6-g55wrv.webp",
+   "assets/catalogo/inf-003-7-piojm1.webp"
+  ]
+ },
+ {
+  "ref": "INF-002",
+  "cat": "powerbanks",
+  "estado": "usado",
+  "titulo": "Arrancador de bateria + powerbank Ultimate Speed 12000 mAh",
+  "resumo": "",
+  "preco": 35,
+  "disp": "disponivel",
+  "specs": [
+   "Arrancador de bateria portátil (booster / jump starter) com função powerbank da Ultimate Speed, 12000 mAh — modelo UMA 12000 C4.",
+   "Muito útil para arrancar o carro quando a bateria fica sem carga, sem precisar de outro veículo nem de cabos. Serve também como powerbank para carregar o telemóvel e tem lanterna LED incorporada.",
+   "Inclui:",
+   "• Arrancador / powerbank",
+   "• Caixa original",
+   "• Bolsa de transporte com fecho",
+   "• Cabo com pinças vermelha e preta",
+   "• Carregador de parede",
+   "• Manual de instruções",
+   "Em bom estado de funcionamento, com marcas normais de utilização. Bateria de lítio a manter a carga. (Usado 2 vezes)"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-002-1-zolfr1.webp"
+  ]
+ },
+ {
+  "ref": "INF-001",
+  "cat": "portateis",
+  "estado": "usado",
+  "titulo": "Portátil HP 15",
+  "resumo": "AMD 2,4 GHz · 8 GB RAM · SSD 128 GB",
+  "preco": 160,
+  "disp": "vendido",
+  "specs": [
+   "Processador AMD a 2,4 GHz",
+   "8 GB de memória RAM",
+   "SSD de 128 GB",
+   "Windows 11 instalado",
+   "Office 2019 instalado"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-001-1.jpg"
+  ],
+  "software": "Windows 11 e Office 2019 anunciados como instalados. Ativação e condições das licenças a confirmar."
+ }
+];
