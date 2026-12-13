@@ -2,7 +2,7 @@
 window.CATALOGO_ARTIGOS=[
  {
   "ref": "INF-019",
-  "cat": "smartphones",
+  "cat": "telemoveis",
   "estado": "usado",
   "titulo": "Samsung Galaxy A50 128GB (Como Novo + Caixa Original)",
   "resumo": "",
