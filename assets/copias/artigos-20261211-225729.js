@@ -1,0 +1,735 @@
+// Ficheiro gerado pelo Gestor do Catálogo. Não editar à mão.
+window.CATALOGO_ARTIGOS=[
+ {
+  "ref": "INF-018",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "Livro \"JavaScript In No Time\" (Elmar Dellwig) - Programação Web / Inglês",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "Vendo livro introdutório de programação web: JavaScript In No Time, escrito por Elmar Dellwig. Um guia prático e direto para aprender os fundamentos da linguagem JavaScript, manipulação de páginas HTML, variáveis, funções e interatividade básica na web.",
+   "Detalhes do livro:",
+   "• Autor: Elmar Dellwig",
+   "• Editora: Markt+Technik / Pearson",
+   "• Idioma: Inglês",
+   "• Estado: Bom estado"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-018-1-payd1t.webp"
+  ],
+  "en": {
+   "titulo": "Book \"Javascript in No Time\" (Elmar Dellwig) - Web Programming / English",
+   "specs": [
+    "I'm selling introductory web programming book: Javascript in no time, written by Elmar Dellwig. A practical and direct guide to learning the fundamentals of the JavaScript language, manipulation of HTML pages, variables, functions and basic interactivity on the web.",
+    "Book details:",
+    "• Author: Elmar Dellwig",
+    "• Publisher: Markt+Technik / Pearson",
+    "• Language: English",
+    "• Condition: good condition"
+   ]
+  },
+  "es": {
+   "titulo": "Libro \"JavaScript In No Time\" (Elmar Dellwig) - Programação Web / Inglês",
+   "specs": [
+    "Vendo libro introdutório de programação web: JavaScript In No Time, escrito por Elmar Dellwig. Um guia prático y direto para aprender os fundamentos da linguagem JavaScript, manipulação de páginas HTML, variáveis, funções y interatividade básica na web.",
+    "Detalhes do libro:",
+    "• Autor: Elmar Dellwig",
+    "• Editora: Markt+Technik / Pearson",
+    "• Idioma: Inglês",
+    "• Estado: Bom estado"
+   ]
+  },
+  "fr": {
+   "titulo": "Livre \"JavaScript In No Time\" (Elmar Dellwig) - Programação Web / Inglês",
+   "specs": [
+    "Vendo livre introdutório de programação web: JavaScript In No Time, escrito por Elmar Dellwig. Um guia prático et direto para aprender os fundamentos da linguagem JavaScript, manipulação de páginas HTML, variáveis, funções et interatividade básica na web.",
+    "Detalhes do livre:",
+    "• Autor: Elmar Dellwig",
+    "• Editora: Markt+Technik / Pearson",
+    "• Idioma: Inglês",
+    "• Estado: Bom estado"
+   ]
+  }
+ },
+ {
+  "ref": "INF-016",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "Livro \"Maximum Linux Security\" (SAMS) - Segurança Informática / Linux",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "Vendo livro técnico clássico de cibersegurança e administração de sistemas: Maximum Linux Security: A Hacker's Guide to Protecting Your Linux Server and Workstation, publicado pela editora SAMS.",
+   "Obra de referência sobre arquitetura de segurança em ambientes Unix/Linux, proteção de servidores, deteção de vulnerabilidades, redes e controlo de acessos. Muito procurado por colecionadores de retrocomputação, entusiastas de Linux e estudantes de segurança informática.",
+   "Detalhes do livro:",
+   "• Autor: Anonymous",
+   "• Editora: SAMS Publishing (1999)",
+   "• Idioma: Inglês",
+   "• Páginas: 768 páginas",
+   "• ISBN-13: 978-0672316708",
+   "• Extras: [Inclui / Não inclui] o CD-ROM original na contracapa.",
+   "• Estado: Bom estado geral de conservação."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-016-1-vwdn34.webp"
+  ],
+  "en": {
+   "titulo": "Book \"Maximum Linux Security\" (SAMS) - Segurança Informática / Linux",
+   "specs": [
+    "Vendo book técnico clássico de cibersegurança and administração de sistemas: Maximum Linux Security: A Hacker's Guide to Protecting Your Linux Server and Workstation, publicado pela editora SAMS.",
+    "Obra de referência sobre arquitetura de segurança em ambientes Unix/Linux, proteção de servidores, deteção de vulnerabilidades, redes and controlo de acessos. Muito procurado por colecionadores de retrocomputação, entusiastas de Linux and estudantes de segurança informática.",
+    "Detalhes do book:",
+    "• Autor: Anonymous",
+    "• Editora: SAMS Publishing (1999)",
+    "• Idioma: Inglês",
+    "• Páginas: 768 páginas",
+    "• ISBN-13: 978-0672316708",
+    "• Extras: [Inclui / Não inclui] o CD-ROM original na contracapa.",
+    "• Estado: Bom estado geral de conservação."
+   ]
+  },
+  "es": {
+   "titulo": "Libro \"Maximum Linux Security\" (SAMS) - Segurança Informática / Linux",
+   "specs": [
+    "Vendo libro técnico clássico de cibersegurança y administração de sistemas: Maximum Linux Security: A Hacker's Guide to Protecting Your Linux Server and Workstation, publicado pela editora SAMS.",
+    "Obra de referência sobre arquitetura de segurança em ambientes Unix/Linux, proteção de servidores, deteção de vulnerabilidades, redes y controlo de acessos. Muito procurado por colecionadores de retrocomputação, entusiastas de Linux y estudantes de segurança informática.",
+    "Detalhes do libro:",
+    "• Autor: Anonymous",
+    "• Editora: SAMS Publishing (1999)",
+    "• Idioma: Inglês",
+    "• Páginas: 768 páginas",
+    "• ISBN-13: 978-0672316708",
+    "• Extras: [Inclui / Não inclui] o CD-ROM original na contracapa.",
+    "• Estado: Bom estado geral de conservação."
+   ]
+  },
+  "fr": {
+   "titulo": "Réserver \"Sécurité maximale Linux\" (SAM) - Sécurité informatique / Linux",
+   "specs": [
+    "Je vends un livre technique classique sur la cybersécurité et l'administration des systèmes : Maximum Linux Security : A Hacker's Guide to Protecting Your Linux Server and Workstation, publié par SAMS.",
+    "Travail de référence sur l'architecture de sécurité dans les environnements UNIX/Linux, la protection des serveurs, la détection de vulnérabilité, les réseaux et le contrôle d'accès. Très recherché par les collectionneurs d'informatique, les passionnés de Linux et les étudiants en sécurité informatique.",
+    "Détails du livre :",
+    "• Auteur : Anonyme",
+    "• Éditeur : Sams Publishing (1999)",
+    "• Langue : anglais",
+    "• Pages : 768 pages",
+    "• ISBN-13 : 978-0672316708",
+    "• Extras : [comprend/ne comprend pas] le CD-ROM d'origine sur la couverture arrière.",
+    "• Condition : Bon état général."
+   ]
+  }
+ },
+ {
+  "ref": "INF-015",
+  "cat": "cabos",
+  "estado": "usado",
+  "titulo": "Cabo Paralelo Impressora LPT (DB25 Macho para Centronics 36 Pinos) - Retro / Matricial",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "Vendo cabo paralelo clássico (IEEE 1284 / LPT) para ligação entre computador e impressora. Ideal para impressoras matriciais, equipamentos industriais/CNC ou sistemas de retrocomputação (PCs antigos).",
+   "Características técnicas:",
+   "• Conector 1: DB25 Macho (25 pinos com parafusos de fixação)",
+   "• Conector 2: Centronics 36 pinos Macho (com molas/clips de fixação)",
+   "• Comprimento: Aprox. 1,5 m a 1,8 m (confirmar medida exata)",
+   "• Cor: Cinzento / Bege clássico",
+   "• Estado: Usado, em bom estado de conservação, com pinos direitos e fichas intactas."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-015-1-7782io.webp"
+  ],
+  "en": {
+   "titulo": "Cable Paralelo Printer LPT (DB25 Macho para Centronics 36 Pinos) - Retro / Matricial",
+   "specs": [
+    "Vendo cable paralelo clássico (IEEE 1284 / LPT) para connection entre computer and printer. Ideal para impressoras matriciais, equipamentos industriais/CNC or sistemas de retrocomputação (PCs antigos).",
+    "Características técnicas:",
+    "• Conector 1: DB25 Macho (25 pinos with parafusos de fixação)",
+    "• Conector 2: Centronics 36 pinos Macho (with molas/clips de fixação)",
+    "• Comprimento: Aprox. 1.5 m a 1.8 m (confirmar medida exata)",
+    "• Color: Grey / Bege clássico",
+    "• Estado: Used, em bom estado de conservação, with pinos direitos and fichas intactas."
+   ]
+  },
+  "es": {
+   "titulo": "Cable Paralelo Impresora LPT (DB25 Macho para Centronics 36 Pinos) - Retro / Matricial",
+   "specs": [
+    "Vendo cable paralelo clássico (IEEE 1284 / LPT) para conexión entre ordenador y impresora. Ideal para impressoras matriciais, equipamentos industriais/CNC o sistemas de retrocomputação (PCs antigos).",
+    "Características técnicas:",
+    "• Conector 1: DB25 Macho (25 pinos con parafusos de fixação)",
+    "• Conector 2: Centronics 36 pinos Macho (con molas/clips de fixação)",
+    "• Comprimento: Aprox. 1,5 m a 1,8 m (confirmar medida exata)",
+    "• Color: Gris / Bege clássico",
+    "• Estado: Usado, em bom estado de conservação, con pinos direitos y fichas intactas."
+   ]
+  },
+  "fr": {
+   "titulo": "Imprimante LPT à câble parallèle (DB25 mâle pour Centronics 36 broches) - rétro / matrice",
+   "specs": [
+    "Je vends un câble parallèle classique (IEEE 1284 / LPT) pour la connexion entre ordinateur et imprimante. Idéal pour les imprimantes à matrice de points, les équipements industriels/CNC ou les systèmes de panneau arrière (anciens PC).",
+    "Caractéristiques techniques :",
+    "• Connecteur 1 : mâle DB25 (25 broches avec boulons)",
+    "• Connecteur 2 : Centronics 36 broches mâles (avec ressorts/clips de fixation)",
+    "• Longueur : env. 1,5 m à 1,8 m (confirmer la mesure exacte)",
+    "• Couleur : Gris / Beige Classique",
+    "• État : utilisé, en bon état, avec des broches droites et des copeaux intacts."
+   ]
+  }
+ },
+ {
+  "ref": "INF-014",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "Microsoft Dynamics CRM 4.0 Step by Step (Microsoft Press) - Inglês",
+  "resumo": "",
+  "preco": 5,
+  "disp": "disponivel",
+  "specs": [
+   "guia oficial de aprendizagem prática da Microsoft Press: Microsoft Dynamics CRM 4.0 Step by Step, ideal para compreender a arquitetura, gestão de clientes, campanhas, relatórios e processos de negócio em sistemas CRM da Microsoft.",
+   "Detalhes do livro:",
+   "• Autores: Mike Snyder, Jim Steger, Kara O'Brien e Brendan Landers",
+   "• Editora: Microsoft Press (2008)",
+   "• Idioma: Inglês",
+   "• Páginas: 480 páginas",
+   "• ISBN-13: 978-0735625761",
+   "• Extras: [Inclui / Não inclui] o CD-ROM original com exercícios práticos e eBook.",
+   "• Estado: Bom estado de conservação."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-014-1-3mdbo2.webp"
+  ],
+  "en": {
+   "titulo": "Microsoft Dynamics CRM 4.0 Step by Step (Microsoft Press) - Inglês",
+   "specs": [
+    "guia oficial de aprendizagem prática da Microsoft Press: Microsoft Dynamics CRM 4.0 Step by Step, ideal para compreender a arquitetura, gestão de clientes, campanhas, relatórios and processos de negócio em sistemas CRM da Microsoft.",
+    "Detalhes do book:",
+    "• Autores: Mike Snyder, Jim Steger, Kara O'Brien and Brendan Landers",
+    "• Editora: Microsoft Press (2008)",
+    "• Idioma: Inglês",
+    "• Páginas: 480 páginas",
+    "• ISBN-13: 978-0735625761",
+    "• Extras: [Inclui / Não inclui] o CD-ROM original with exercícios práticos and eBook.",
+    "• Estado: Bom estado de conservação."
+   ]
+  },
+  "es": {
+   "titulo": "Microsoft Dynamics CRM 4.0 Step by Step (Microsoft Press) - Inglês",
+   "specs": [
+    "guia oficial de aprendizagem prática da Microsoft Press: Microsoft Dynamics CRM 4.0 Step by Step, ideal para compreender a arquitetura, gestão de clientes, campanhas, relatórios y processos de negócio em sistemas CRM da Microsoft.",
+    "Detalhes do libro:",
+    "• Autores: Mike Snyder, Jim Steger, Kara O'Brien y Brendan Landers",
+    "• Editora: Microsoft Press (2008)",
+    "• Idioma: Inglês",
+    "• Páginas: 480 páginas",
+    "• ISBN-13: 978-0735625761",
+    "• Extras: [Inclui / Não inclui] o CD-ROM original con exercícios práticos y eBook.",
+    "• Estado: Bom estado de conservação."
+   ]
+  },
+  "fr": {
+   "titulo": "Microsoft Dynamics CRM 4.0 étape par étape (Microsoft Press) - Français",
+   "specs": [
+    "Guide d'apprentissage pratique Microsoft Press : Microsoft Dynamics CRM 4.0 étape par étape, idéal pour comprendre l'architecture, la gestion des clients, les campagnes, les rapports et les processus métier dans les systèmes Microsoft CRM.",
+    "Détails du livre :",
+    "• Auteurs : Mike Snyder, Jim Steger, Kara O'Brien et Brendan Landers",
+    "• Éditeur : Microsoft Press (2008)",
+    "• Langue : anglais",
+    "• Pages : 480 pages",
+    "• ISBN-13 : 978-0735625761",
+    "• Extras : [comprend/ne comprend pas] le CD-ROM original avec des exercices pratiques et un livre électronique.",
+    "• État : bon état."
+   ]
+  }
+ },
+ {
+  "ref": "INF-013",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "TCP/IP: Tutorial e Técnico - (IBM / Makron Books) - Redes e Informática",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "livro técnico de referência sobre redes de computadores: TCP/IP: Tutorial e Técnico, publicado pela Makron Books em parceria com a IBM. Excelente manual de consulta e estudo para estudantes de Engenharia Informática, Redes ou profissionais de sistemas.",
+   "Temas abordados:",
+   "• Arquitetura e protocolos TCP/IP",
+   "• Tecnologias emergentes e padrões (incluindo IPv6)",
+   "• Segurança na Internet e escalabilidade de servidores",
+   "• Multimédia, multicasting e protocolos de qualidade de serviço (QoS)",
+   "Detalhes do livro:",
+   "• Autores: Martin W. Murhammer, Orcun Atakan, Stefan Bretz, Larry R. Pugh, Kazunari Suzuki, David H. Wood",
+   "• Editora: Makron Books / IBM (2000)",
+   "• Idioma: Português",
+   "• Páginas: 690 páginas",
+   "• ISBN-13: 978-8534611886",
+   "• Estado: Bom estado de conservação."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-013-1-y267mc.webp"
+  ],
+  "en": {
+   "titulo": "TCP/IP: Tutorial and Técnico - (IBM / Makron Books) - Redes and Informática",
+   "specs": [
+    "book técnico de referência sobre redes de computadores: TCP/IP: Tutorial and Técnico, publicado pela Makron Books em parceria with a IBM. Excelente manual de consulta and estudo para estudantes de Engenharia Informática, Redes or profissionais de sistemas.",
+    "Temas abordados:",
+    "• Arquitetura and protocolos TCP/IP",
+    "• Tecnologias emergentes and padrões (including IPv6)",
+    "• Segurança na Internet and escalabilidade de servidores",
+    "• Multimédia, multicasting and protocolos de qualidade de serviço (QoS)",
+    "Detalhes do book:",
+    "• Autores: Martin W. Murhammer, Orcun Atakan, Stefan Bretz, Larry R. Pugh, Kazunari Suzuki, David H. Wood",
+    "• Editora: Makron Books / IBM (2000)",
+    "• Idioma: Portuguese",
+    "• Páginas: 690 páginas",
+    "• ISBN-13: 978-8534611886",
+    "• Estado: Bom estado de conservação."
+   ]
+  },
+  "es": {
+   "titulo": "TCP/IP: Tutorial y Técnico - (IBM / Makron Books) - Redes y Informática",
+   "specs": [
+    "libro técnico de referência sobre redes de computadores: TCP/IP: Tutorial y Técnico, publicado pela Makron Books em parceria con a IBM. Excelente manual de consulta y estudo para estudantes de Engenharia Informática, Redes o profissionais de sistemas.",
+    "Temas abordados:",
+    "• Arquitetura y protocolos TCP/IP",
+    "• Tecnologias emergentes y padrões (incluyendo IPv6)",
+    "• Segurança na Internet y escalabilidade de servidores",
+    "• Multimédia, multicasting y protocolos de qualidade de serviço (QoS)",
+    "Detalhes do libro:",
+    "• Autores: Martin W. Murhammer, Orcun Atakan, Stefan Bretz, Larry R. Pugh, Kazunari Suzuki, David H. Wood",
+    "• Editora: Makron Books / IBM (2000)",
+    "• Idioma: Portugués",
+    "• Páginas: 690 páginas",
+    "• ISBN-13: 978-8534611886",
+    "• Estado: Bom estado de conservação."
+   ]
+  },
+  "fr": {
+   "titulo": "TCP/IP : tutoriel et technique - (IBM / Makron Books) - Réseaux et informatique",
+   "specs": [
+    "Livre technique de référence sur les réseaux informatiques : TCP/IP : tutoriel et technique, publié par Makron Books en partenariat avec IBM. Excellent manuel de consultation et d'étude pour les étudiants en génie informatique, les réseaux ou les professionnels des systèmes.",
+    "Sujets abordés :",
+    "• Architecture et protocoles TCP/IP",
+    "• Technologies et normes émergentes (y compris IPv6)",
+    "• Sécurité Internet et évolutivité des serveurs",
+    "• Protocoles de qualité multimédia, de multidiffusion et de qualité de service (QoS)",
+    "Détails du livre :",
+    "• Auteurs : Martin W. Murhammer, Orcun Atakan, Stefan Bretz, Larry R. Pugh, Kazunari Suzuki, David H. Wood",
+    "• Éditeur : Makron Books / IBM (2000)",
+    "• Langue : portugais",
+    "• Pages : 690 pages",
+    "• ISBN-13 : 978-8534611886",
+    "• État : bon état."
+   ]
+  }
+ },
+ {
+  "ref": "INF-012",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "\"Wireless Java Programming with J2ME\" (Edição Coreana / SAMS) - Programação",
+  "resumo": "",
+  "preco": 5,
+  "disp": "disponivel",
+  "specs": [
+   "Livro técnico clássico de programação mobile: Wireless Java Programming with J2ME  edição publicada pela Information Publishing Group em parceria com a editora SAMS (2001).",
+   "Nota importante: O texto explicativo do livro encontra-se em coreano, mantendo os exemplos de código e termos técnicos em inglês. Ideal para colecionadores de informática retro, curiosidade ou estudantes de coreano.",
+   "• Autores: Yu Feng e Dr. Jun Zhu",
+   "• Editora: Information Publishing Group / SAMS (2001)",
+   "• Idioma: Coreano (código em Inglês)",
+   "• ISBN-13: 978-8976278623",
+   "• Estado: Bom estado de conservação."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-012-1-fwshc3.webp"
+  ],
+  "en": {
+   "titulo": "\"Wireless Java Programming with J2ME\" (Edição Coreana / SAMS) - Programação",
+   "specs": [
+    "Book técnico clássico de programação mobile: Wireless Java Programming with J2ME  edição publicada pela Information Publishing Group em parceria with a editora SAMS (2001).",
+    "Nota importante: O texto explicativo do book encontra-se em coreano, mantendo os exemplos de código and termos técnicos em inglês. Ideal para colecionadores de informática retro, curiosidade or estudantes de coreano.",
+    "• Autores: Yu Feng and Dr. Jun Zhu",
+    "• Editora: Information Publishing Group / SAMS (2001)",
+    "• Idioma: Coreano (código em Inglês)",
+    "• ISBN-13: 978-8976278623",
+    "• Estado: Bom estado de conservação."
+   ]
+  },
+  "es": {
+   "titulo": "\"Wireless Java Programming with J2ME\" (Edição Coreana / SAMS) - Programação",
+   "specs": [
+    "Libro técnico clássico de programação mobile: Wireless Java Programming with J2ME  edição publicada pela Information Publishing Group em parceria con a editora SAMS (2001).",
+    "Nota importante: O texto explicativo do libro encontra-se em coreano, mantendo os exemplos de código y termos técnicos em inglês. Ideal para colecionadores de informática retro, curiosidade o estudantes de coreano.",
+    "• Autores: Yu Feng y Dr. Jun Zhu",
+    "• Editora: Information Publishing Group / SAMS (2001)",
+    "• Idioma: Coreano (código em Inglês)",
+    "• ISBN-13: 978-8976278623",
+    "• Estado: Bom estado de conservação."
+   ]
+  },
+  "fr": {
+   "titulo": "\"Programmation Java sans fil avec J2ME\" (édition coréenne / SAMS) - Programmation",
+   "specs": [
+    "Livre technique de programmation mobile classique : Programmation sans fil Java avec édition J2ME publiée par le groupe de publication d'informations en partenariat avec Editora Sams (2001).",
+    "Remarque importante : le texte explicatif du livre est en coréen, en conservant les exemples de code et les termes techniques en anglais. Idéal pour les collectionneurs d'ordinateurs rétro, la curiosité ou les étudiants coréens.",
+    "• Auteurs : Yu Feng et le Dr Jun Zhu",
+    "• Éditeur : Groupe de publication d'informations / SAMS (2001)",
+    "• Langue : Coréen (code anglais)",
+    "• ISBN-13 : 978-8976278623",
+    "• État : bon état."
+   ]
+  }
+ },
+ {
+  "ref": "INF-011",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "\"Wireless Java Programming with J2ME\" (Edição Coreana / SAMS) - Programação",
+  "resumo": "",
+  "preco": 8,
+  "disp": "disponivel",
+  "specs": [
+   "livro técnico de programação web em Java: Pro JSP (3rd Edition), da editora Apress (coleção The Expert's Voice). Abrange especificações JSP 2.0, Servlet 2.4, JSTL, Struts e Hibernate.",
+   "• Autores: Simon Brown, Sam Dalton, Dan Jepp, Dave Johnson, Sing Li, Matt Raible",
+   "• Idioma: Inglês",
+   "• ISBN-13: 978-1590592250",
+   "• Estado: Bom estado de conservação"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-011-1-5kk2ez.webp"
+  ],
+  "en": {
+   "titulo": "\"Wireless Java Programming with J2ME\" (Edição Coreana / SAMS) - Programação",
+   "specs": [
+    "book técnico de programação web em Java: Pro JSP (3rd Edition), da editora Apress (coleção The Expert's Voice). Abrange especificações JSP 2.0, Servlet 2.4, JSTL, Struts and Hibernate.",
+    "• Autores: Simon Brown, Sam Dalton, Dan Jepp, Dave Johnson, Sing Li, Matt Raible",
+    "• Idioma: Inglês",
+    "• ISBN-13: 978-1590592250",
+    "• Estado: Bom estado de conservação"
+   ]
+  },
+  "es": {
+   "titulo": "\"Wireless Java Programming with J2ME\" (Edição Coreana / SAMS) - Programação",
+   "specs": [
+    "libro técnico de programação web em Java: Pro JSP (3rd Edition), da editora Apress (coleção The Expert's Voice). Abrange especificações JSP 2.0, Servlet 2.4, JSTL, Struts y Hibernate.",
+    "• Autores: Simon Brown, Sam Dalton, Dan Jepp, Dave Johnson, Sing Li, Matt Raible",
+    "• Idioma: Inglês",
+    "• ISBN-13: 978-1590592250",
+    "• Estado: Bom estado de conservação"
+   ]
+  },
+  "fr": {
+   "titulo": "\"Programmation Java sans fil avec J2ME\" (édition coréenne / SAMS) - Programmation",
+   "specs": [
+    "Livre technique de programmation Web en Java : Pro JSP (3e édition), par Editora Apress (la collection vocale de l'expert). Il couvre les spécifications JSP 2.0, Servlet 2.4, JSTL, Struts et Hibernate.",
+    "• Auteurs : Simon Brown, Sam Dalton, Dan Jepp, Dave Johnson, Sing Li, Matt Raable",
+    "• Langue : anglais",
+    "• ISBN-13 : 978-1590592250",
+    "• État : bon état"
+   ]
+  }
+ },
+ {
+  "ref": "INF-010",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "Advanced Techniques for Java Developers – Revised Edition (Wiley, 1999)",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "Livro Advanced Techniques for Java Developers (Revised Edition), de Daniel J. Berg e J. Steven Fritzinger, publicado pela Wiley em 1999. Está em inglês e tem cerca de 500 páginas. ISBN-10: 0471327182 / ISBN-13: 978-0471327189.",
+   "A edição revista cobre a plataforma Java 2. Trata de redes e I/O, JavaBeans e Enterprise JavaBeans, servlets, threads, segurança, JNI e JDBC. É uma boa peça para colecionadores, fãs de informática retro e quem gosta de ver como se programava em Java no final dos anos 90.",
+   "Estado: bom estado"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-010-1-0t6x4r.webp"
+  ],
+  "en": {
+   "titulo": "Advanced Techniques for Java Developers – Revised Edition (Wiley, 1999)",
+   "specs": [
+    "Book Advanced Techniques for Java Developers (Revised Edition), de Daniel J. Berg and J. Steven Fritzinger, publicado pela Wiley em 1999. Está em inglês and tem cerca de 500 páginas. ISBN-10: 0471327182 / ISBN-13: 978-0471327189.",
+    "A edição revista cobre a plataforma Java 2. Trata de redes and I/O, JavaBeans and Enterprise JavaBeans, servlets, threads, segurança, JNI and JDBC. É uma boa peça para colecionadores, fãs de informática retro and quem gosta de ver como se programava em Java no final dos anos 90.",
+    "Estado: bom estado"
+   ]
+  },
+  "es": {
+   "titulo": "Advanced Techniques for Java Developers – Revised Edition (Wiley, 1999)",
+   "specs": [
+    "Libro Advanced Techniques for Java Developers (Revised Edition), de Daniel J. Berg y J. Steven Fritzinger, publicado pela Wiley em 1999. Está em inglês y tem cerca de 500 páginas. ISBN-10: 0471327182 / ISBN-13: 978-0471327189.",
+    "A edição revista cobre a plataforma Java 2. Trata de redes y I/O, JavaBeans y Enterprise JavaBeans, servlets, threads, segurança, JNI y JDBC. É uma boa peça para colecionadores, fãs de informática retro y quem gosta de ver como se programava em Java no final dos anos 90.",
+    "Estado: bom estado"
+   ]
+  },
+  "fr": {
+   "titulo": "Techniques avancées pour les développeurs Java – Edition révisée (Wiley, 1999)",
+   "specs": [
+    "Advanced Techniques for Java Developers (édition révisée) Livre de Daniel J. Berg et J. Steven Fritzinger, publié par Wiley en 1999. Il est en anglais et dure environ 500 pages. ISBN-10 : 0471327182 / ISBN-13 : 978-0471327189.",
+    "L'édition révisée couvre la plate-forme Java 2. Il traite des réseaux et des E/S, des JavaBeans et des entreprises, des servlets, des threads, de la sécurité, JNI et JDBC. C'est une bonne pièce pour les collectionneurs, les fans d'ordinateurs rétro et ceux qui aiment voir comment il a été programmé en Java à la fin des années 90.",
+    "État : bon état"
+   ]
+  }
+ },
+ {
+  "ref": "INF-009",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "Linux System Administration – Carling, Degler & Dennis (New Riders, 1999)",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "Livro Linux System Administration, de M. Carling, Stephen Degler e James Dennis, com prefácio de Eric S. Raymond. É a 1.ª edição, de 1999, publicada pela New Riders (Sams Publishing). Está em inglês e tem cerca de 368 páginas. ISBN-10: 1562059343 / ISBN-13: 978-1562059347.",
+   "Cobre a administração de sistemas Linux: instalação, configuração, utilizadores, redes e manutenção do dia a dia. É uma boa peça para colecionadores, fãs de informática retro e quem gosta de ver como era o Linux no final dos anos 90.",
+   "Estado: bom estado"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-009-1-o3s8wf.webp"
+  ],
+  "en": {
+   "titulo": "Linux System Administration – Carling, Degler & Dennis (New Riders, 1999)",
+   "specs": [
+    "Book Linux System Administration, de M. Carling, Stephen Degler and James Dennis, with prefácio de Eric S. Raymond. É a 1.ª edição, de 1999, publicada pela New Riders (Sams Publishing). Está em inglês and tem cerca de 368 páginas. ISBN-10: 1562059343 / ISBN-13: 978-1562059347.",
+    "Cobre a administração de sistemas Linux: instalação, configuração, utilizadores, redes and manutenção do dia a dia. É uma boa peça para colecionadores, fãs de informática retro and quem gosta de ver como era o Linux no final dos anos 90.",
+    "Estado: bom estado"
+   ]
+  },
+  "es": {
+   "titulo": "Linux System Administration – Carling, Degler & Dennis (New Riders, 1999)",
+   "specs": [
+    "Libro Linux System Administration, de M. Carling, Stephen Degler y James Dennis, con prefácio de Eric S. Raymond. É a 1.ª edição, de 1999, publicada pela New Riders (Sams Publishing). Está em inglês y tem cerca de 368 páginas. ISBN-10: 1562059343 / ISBN-13: 978-1562059347.",
+    "Cobre a administração de sistemas Linux: instalação, configuração, utilizadores, redes y manutenção do dia a dia. É uma boa peça para colecionadores, fãs de informática retro y quem gosta de ver como era o Linux no final dos anos 90.",
+    "Estado: bom estado"
+   ]
+  },
+  "fr": {
+   "titulo": "Administration des systèmes Linux – Carling, Degler & Dennis (New Riders, 1999)",
+   "specs": [
+    "Administration du système Linux par M. Carling, Stephen Degler et James Dennis, avec une préface d'Eric S. Raymond. Il s'agit de la 1ère édition de 1999, publiée par New Riders (Sams Publishing). Il est en anglais et compte environ 368 pages. ISBN-10 : 1562059343 / ISBN-13 : 978-1562059347.",
+    "Il couvre l'administration de systèmes Linux : installation, configuration, utilisateurs, réseaux et maintenance quotidienne. C'est une bonne pièce pour les collectionneurs, les fans d'ordinateurs rétro et qui aime voir à quoi ressemblait Linux à la fin des années 90.",
+    "État : bon état"
+   ]
+  }
+ },
+ {
+  "ref": "INF-008",
+  "cat": "livros",
+  "estado": "usado",
+  "titulo": "Special Edition Using ISDN (2.ª edição) – James Y. Bryce – Que, 1996",
+  "resumo": "",
+  "preco": 10,
+  "disp": "disponivel",
+  "specs": [
+   "o livro Special Edition Using ISDN, 2.ª edição, de James Y. Bryce, publicado pela Que. Está em inglês.",
+   "É uma referência completa sobre RDIS (ISDN). Explica os conceitos e a terminologia, os tipos de serviços e equipamentos, e como ligar o Windows 95 e o Windows NT a uma rede RDIS. Trata ainda do acesso à Internet e a serviços online em casa ou em pequenas empresas.",
+   "É uma boa peça para quem gosta de informática retro, para colecionadores ou para quem estuda a história das telecomunicações.",
+   "Estado: bom estado"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-008-1-tikpcs.webp"
+  ],
+  "en": {
+   "titulo": "Special Edition Using ISDN (2.ª edição) – James Y. Bryce – Que, 1996",
+   "specs": [
+    "o book Special Edition Using ISDN, 2.ª edição, de James Y. Bryce, publicado pela Que. Está em inglês.",
+    "É uma referência completa sobre RDIS (ISDN). Explica os conceitos and a terminologia, os tipos de serviços and equipamentos, and como ligar o Windows 95 and o Windows NT a uma rede RDIS. Trata ainda do acesso à Internet and a serviços online em casa or em pequenas empresas.",
+    "É uma boa peça para quem gosta de informática retro, para colecionadores or para quem estuda a história das telecomunicações.",
+    "Estado: bom estado"
+   ]
+  },
+  "es": {
+   "titulo": "Special Edition Using ISDN (2.ª edição) – James Y. Bryce – Que, 1996",
+   "specs": [
+    "o libro Special Edition Using ISDN, 2.ª edição, de James Y. Bryce, publicado pela Que. Está em inglês.",
+    "É uma referência completa sobre RDIS (ISDN). Explica os conceitos y a terminologia, os tipos de serviços y equipamentos, y como ligar o Windows 95 y o Windows NT a uma rede RDIS. Trata ainda do acesso à Internet y a serviços online em casa o em pequenas empresas.",
+    "É uma boa peça para quem gosta de informática retro, para colecionadores o para quem estuda a história das telecomunicações.",
+    "Estado: bom estado"
+   ]
+  },
+  "fr": {
+   "titulo": "Édition spéciale utilisant le RNIS (2e édition) – James Y. Bryce – Que, 1996",
+   "specs": [
+    "Le livre Special Edition utilisant RNIS, 2e édition, par James Y. Bryce, publié par Que. C'est en anglais.",
+    "Il s'agit d'une référence complète sur le RNIS (RNIS). Il explique les concepts et la terminologie, les types de services et d'équipements, et comment connecter Windows 95 et Windows NT à un réseau RNIS. Il s'occupe également de l'accès à Internet et des services en ligne à domicile ou dans les petites entreprises.",
+    "C'est une bonne pièce pour ceux qui aiment les ordinateurs rétro, pour les collectionneurs ou pour ceux qui étudient l'histoire des télécommunications.",
+    "État : bon état"
+   ]
+  }
+ },
+ {
+  "ref": "INF-007",
+  "cat": "cabos",
+  "estado": "usado",
+  "titulo": "Samsung Galaxy Watch 46mm (SM-R800) — com caixa e bracelete extra",
+  "resumo": "",
+  "preco": 65,
+  "disp": "disponivel",
+  "specs": [
+   "Livro de Informática - Using ISDN - Special Edition - The most Complete reference"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-007-5-znm61a.webp",
+   "assets/catalogo/inf-007-2-ke0uqi.webp",
+   "assets/catalogo/inf-007-1-6w4ye0.webp",
+   "assets/catalogo/inf-007-3-zi3ry4.webp",
+   "assets/catalogo/inf-007-4-g70bo4.webp"
+  ],
+  "en": {
+   "titulo": "Samsung Galaxy Watch 46mm (SM-R800) — with box and bracelete extra",
+   "specs": [
+    "Book de Informática - Using ISDN - Special Edition - The most Complete reference"
+   ]
+  },
+  "es": {
+   "titulo": "Samsung Galaxy Watch 46mm (SM-R800) — con caja y bracelete extra",
+   "specs": [
+    "Libro de Informática - Using ISDN - Special Edition - The most Complete reference"
+   ]
+  }
+ },
+ {
+  "ref": "INF-006",
+  "cat": "hifi",
+  "estado": "usado",
+  "titulo": "Placa Principal / Motherboard TV Samsung UE55KU6400 (BN41-02528A)",
+  "resumo": "",
+  "preco": 50,
+  "disp": "disponivel",
+  "specs": [
+   "Placa principal (main board / motherboard) original retirada de televisão Samsung modelo UE55KU6400.",
+   "Placa 100% funcional e testada (retirada de equipamento com o painel/ecrã partido). Ideal para reparação de TVs com avarias de imagem, som, portas HDMI ou que não ligam.",
+   "• Modelo de TV compatível: Samsung UE55KU6400 (e variantes da série KU6400 / KU6500 com a mesma referência)",
+   "• Ligações: 3x HDMI, 2x USB, Ótica, Ethernet (LAN), Antena/Satélite"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-006-1-9lzjsq.webp",
+   "assets/catalogo/inf-006-2-yv2vyl.webp"
+  ]
+ },
+ {
+  "ref": "INF-005",
+  "cat": "hifi",
+  "estado": "usado",
+  "titulo": "Placa Fonte de Alimentação TV Samsung BN44-00876A / L55E6_KSM",
+  "resumo": "",
+  "preco": 45,
+  "disp": "disponivel",
+  "specs": [
+   "Placa de fonte de alimentação (Power Supply Board) original retirada de televisão Samsung modelo UE55KU6400.",
+   "Placa 100% funcional e testada (retirada de TV com o ecrã partido). Ideal para reparar televisores Samsung que não ligam, não dão sinal de stand-by ou têm problemas de retro iluminação (LEDs).",
+   "Referências da placa (visíveis na etiqueta):",
+   "• Referência PCB / Modelo: L55E6_KSM / PSLF171S08A",
+   "• Modelos de TV compatíveis: Samsung UE55KU6400, UE55KU6500, UE55MU6405, UE55MU6505, UE49KU6400, entre outros das séries KU6400 / KU6500 / MU6400 / MU6500 que utilizem esta mesma referência.",
+   "Entrega e envio:",
+   "• Entrego em mão na zona de Parede / Carcavelos / Cascais / Oeiras.",
+   "• Possibilidade de envio por correio registado (bem acondicionada em plástico bolha/proteção antiestática) com portes a cargo do comprador.",
+   "(Nota: Também tenho disponível a placa principal / motherboard da mesma TV)."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-005-1-w68mim.webp",
+   "assets/catalogo/inf-005-2-la8pvd.webp"
+  ]
+ },
+ {
+  "ref": "INF-004",
+  "cat": "impressoras",
+  "estado": "usado",
+  "titulo": "Impressora Laser a Cores Wi-Fi Samsung Xpress C410W",
+  "resumo": "",
+  "preco": 35,
+  "disp": "disponivel",
+  "specs": [
+   "Impressora laser a cores Samsung Xpress C410W, compacta, silenciosa e ideal para casa ou pequeno escritório. Por ser a laser (toner), a tinta não seca mesmo que passe muito tempo sem imprimir.",
+   "Nota importante: A impressora encontra-se em bom estado estético e a funcionar perfeitamente a nível mecânico/eletrónico, mas necessita de substituição de toners (motivo pelo qual está a este preço acessível).",
+   "Características principais:",
+   "• Tecnologia: Impressão Laser a Cores e a Preto (alta nitidez até 2400 x 600 dpi)",
+   "• Conectividade: Wi-Fi integrado, configuração rápida com botão WPS, NFC (impressão direta encostando o telemóvel) e porta USB",
+   "• Compatibilidade: Impressão fácil a partir de PC (Windows/Mac) ou smartphone/tablet (Android e iOS)",
+   "• Formato compacto: Ocupa pouco espaço na secretária (38,2 x 30,9 x 21,1 cm | cerca de 9,8 kg)",
+   "• Funções extra: Botão Eco dedicado para poupança de toner e energia",
+   "O que está incluído e entrega:",
+   "• Impressora Samsung Xpress C410W e cabo de alimentação."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-004-1-ntpy0v.webp",
+   "assets/catalogo/inf-004-2-0htvcx.webp"
+  ]
+ },
+ {
+  "ref": "INF-003",
+  "cat": "hifi",
+  "estado": "usado",
+  "titulo": "Amplificador Integrado Estéreo Nakamichi Amplifier 1 (Hi-Fi)",
+  "resumo": "",
+  "preco": 480,
+  "disp": "disponivel",
+  "specs": [
+   "Amplificador integrado estéreo Nakamichi Amplifier 1, modelo de referência da marca japonesa com tecnologia Harmonic Time Alignment e excelente construção (15 kg).",
+   "Equipamento muito potente, dinâmico e com ótimo controlo de graves, ideal para quem procura qualidade de som Hi-Fi genuína. Inclui andar de Phono integrado de alta qualidade para gira-discos (compatível com células MM e MC).",
+   "Características principais:",
+   "• Potência: 80 W por canal a 8 Ω (potência dinâmica de 180 W a 4 Ω)",
+   "• Entradas: Phono (MM / MC), CD, Tuner, Aux, Tape 1 e Tape 2",
+   "• Saídas: Suporta dois pares de colunas (A / B ou A+B), saída para auscultadores e Pre-Out",
+   "• Funcionalidades extra: Modo CD Direct, controlos de tonalidade (Bass / Treble / Balance) e Audio Mute",
+   "• Dimensões e peso: 430 x 125 x 360 mm | 15 kg",
+   "• Voltagem: 230V (versão europeia)",
+   "Estado e condições:",
+   "• Em muito bom estado estético e a funcionar perfeitamente em todos os canais."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-003-1-76swj8.webp",
+   "assets/catalogo/inf-003-2-xmuyji.webp",
+   "assets/catalogo/inf-003-3-xrko9x.webp",
+   "assets/catalogo/inf-003-4-wtp8hf.webp",
+   "assets/catalogo/inf-003-5-3bjyhd.webp",
+   "assets/catalogo/inf-003-6-g55wrv.webp",
+   "assets/catalogo/inf-003-7-piojm1.webp"
+  ]
+ },
+ {
+  "ref": "INF-002",
+  "cat": "powerbanks",
+  "estado": "usado",
+  "titulo": "Arrancador de bateria + powerbank Ultimate Speed 12000 mAh",
+  "resumo": "",
+  "preco": 35,
+  "disp": "disponivel",
+  "specs": [
+   "Arrancador de bateria portátil (booster / jump starter) com função powerbank da Ultimate Speed, 12000 mAh — modelo UMA 12000 C4.",
+   "Muito útil para arrancar o carro quando a bateria fica sem carga, sem precisar de outro veículo nem de cabos. Serve também como powerbank para carregar o telemóvel e tem lanterna LED incorporada.",
+   "Inclui:",
+   "• Arrancador / powerbank",
+   "• Caixa original",
+   "• Bolsa de transporte com fecho",
+   "• Cabo com pinças vermelha e preta",
+   "• Carregador de parede",
+   "• Manual de instruções",
+   "Em bom estado de funcionamento, com marcas normais de utilização. Bateria de lítio a manter a carga. (Usado 2 vezes)"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-002-1-zolfr1.webp"
+  ]
+ },
+ {
+  "ref": "INF-001",
+  "cat": "portateis",
+  "estado": "usado",
+  "titulo": "Portátil HP 15",
+  "resumo": "AMD 2,4 GHz · 8 GB RAM · SSD 128 GB",
+  "preco": 160,
+  "disp": "vendido",
+  "specs": [
+   "Processador AMD a 2,4 GHz",
+   "8 GB de memória RAM",
+   "SSD de 128 GB",
+   "Windows 11 instalado",
+   "Office 2019 instalado"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-001-1.jpg"
+  ],
+  "software": "Windows 11 e Office 2019 anunciados como instalados. Ativação e condições das licenças a confirmar."
+ }
+];

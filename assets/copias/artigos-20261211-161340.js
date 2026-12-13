@@ -1,0 +1,102 @@
+// Ficheiro gerado pelo Gestor do Catálogo. Não editar à mão.
+window.CATALOGO_ARTIGOS=[
+ {
+  "ref": "INF-004",
+  "cat": "impressoras",
+  "estado": "usado",
+  "titulo": "Impressora Laser a Cores Wi-Fi Samsung Xpress C410W",
+  "resumo": "",
+  "preco": 35,
+  "disp": "disponivel",
+  "specs": [
+   "Impressora laser a cores Samsung Xpress C410W, compacta, silenciosa e ideal para casa ou pequeno escritório. Por ser a laser (toner), a tinta não seca mesmo que passe muito tempo sem imprimir.",
+   "Nota importante: A impressora encontra-se em bom estado estético e a funcionar perfeitamente a nível mecânico/eletrónico, mas necessita de substituição de toners (motivo pelo qual está a este preço acessível).",
+   "Características principais:",
+   "• Tecnologia: Impressão Laser a Cores e a Preto (alta nitidez até 2400 x 600 dpi)",
+   "• Conectividade: Wi-Fi integrado, configuração rápida com botão WPS, NFC (impressão direta encostando o telemóvel) e porta USB",
+   "• Compatibilidade: Impressão fácil a partir de PC (Windows/Mac) ou smartphone/tablet (Android e iOS)",
+   "• Formato compacto: Ocupa pouco espaço na secretária (38,2 x 30,9 x 21,1 cm | cerca de 9,8 kg)",
+   "• Funções extra: Botão Eco dedicado para poupança de toner e energia",
+   "O que está incluído e entrega:",
+   "• Impressora Samsung Xpress C410W e cabo de alimentação."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-004-1-v14au5.webp"
+  ]
+ },
+ {
+  "ref": "INF-003",
+  "cat": "hifi",
+  "estado": "usado",
+  "titulo": "Amplificador Integrado Estéreo Nakamichi Amplifier 1 (Hi-Fi)",
+  "resumo": "",
+  "preco": 480,
+  "disp": "disponivel",
+  "specs": [
+   "Vendo amplificador integrado estéreo Nakamichi Amplifier 1, modelo de referência da marca japonesa com tecnologia Harmonic Time Alignment e excelente construção (15 kg).",
+   "Equipamento muito potente, dinâmico e com ótimo controlo de graves, ideal para quem procura qualidade de som Hi-Fi genuína. Inclui andar de Phono integrado de alta qualidade para gira-discos (compatível com células MM e MC).",
+   "Características principais:",
+   "• Potência: 80 W por canal a 8 Ω (potência dinâmica de 180 W a 4 Ω)",
+   "• Entradas: Phono (MM / MC), CD, Tuner, Aux, Tape 1 e Tape 2",
+   "• Saídas: Suporta dois pares de colunas (A / B ou A+B), saída para auscultadores e Pre-Out",
+   "• Funcionalidades extra: Modo CD Direct, controlos de tonalidade (Bass / Treble / Balance) e Audio Mute",
+   "• Dimensões e peso: 430 x 125 x 360 mm | 15 kg",
+   "• Voltagem: 230V (versão europeia)",
+   "Estado e condições:",
+   "• Em muito bom estado estético e a funcionar perfeitamente em todos os canais."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-003-1-76swj8.webp",
+   "assets/catalogo/inf-003-2-xmuyji.webp",
+   "assets/catalogo/inf-003-3-xrko9x.webp",
+   "assets/catalogo/inf-003-4-wtp8hf.webp",
+   "assets/catalogo/inf-003-5-3bjyhd.webp",
+   "assets/catalogo/inf-003-6-g55wrv.webp",
+   "assets/catalogo/inf-003-7-piojm1.webp"
+  ]
+ },
+ {
+  "ref": "INF-002",
+  "cat": "powerbanks",
+  "estado": "usado",
+  "titulo": "Arrancador de bateria + powerbank Ultimate Speed 12000 mAh",
+  "resumo": "",
+  "preco": 35,
+  "disp": "disponivel",
+  "specs": [
+   "arrancador de bateria portátil (booster / jump starter) com função powerbank da Ultimate Speed, 12000 mAh — modelo UMA 12000 C4.",
+   "Muito útil para arrancar o carro quando a bateria fica sem carga, sem precisar de outro veículo nem de cabos. Serve também como powerbank para carregar o telemóvel e tem lanterna LED incorporada.",
+   "Inclui:",
+   "• Arrancador / powerbank",
+   "• Caixa original",
+   "• Bolsa de transporte com fecho",
+   "• Cabo com pinças vermelha e preta",
+   "• Carregador de parede",
+   "• Manual de instruções",
+   "Em bom estado de funcionamento, com marcas normais de utilização. Bateria de lítio a manter a carga. (Usado 2 vezes)"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-002-1-zolfr1.webp"
+  ]
+ },
+ {
+  "ref": "INF-001",
+  "cat": "portateis",
+  "estado": "usado",
+  "titulo": "Portátil HP 15",
+  "resumo": "AMD 2,4 GHz · 8 GB RAM · SSD 128 GB",
+  "preco": 160,
+  "disp": "vendido",
+  "specs": [
+   "Processador AMD a 2,4 GHz",
+   "8 GB de memória RAM",
+   "SSD de 128 GB",
+   "Windows 11 instalado",
+   "Office 2019 instalado"
+  ],
+  "fotos": [
+   "assets/catalogo/inf-001-1.jpg"
+  ],
+  "software": "Windows 11 e Office 2019 anunciados como instalados. Ativação e condições das licenças a confirmar."
+ }
+];
