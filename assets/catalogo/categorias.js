@@ -328,6 +328,16 @@ window.CATALOGO_TAXONOMIA={
     "es": "Otros componentes",
     "fr": "Autres composants"
    }
+  },
+  {
+   "key": "smartphones",
+   "grupo": "outros",
+   "nome": {
+    "pt": "Smartphones",
+    "en": "",
+    "es": "",
+    "fr": ""
+   }
   }
  ]
 };

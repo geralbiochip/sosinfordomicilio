@@ -1,6 +1,50 @@
 // Ficheiro gerado pelo Gestor do Catálogo. Não editar à mão.
 window.CATALOGO_ARTIGOS=[
  {
+  "ref": "INF-019",
+  "cat": "smartphones",
+  "estado": "usado",
+  "titulo": "Samsung Galaxy A50 128GB (Como Novo + Caixa Original)",
+  "resumo": "",
+  "preco": 190,
+  "disp": "disponivel",
+  "specs": [
+   "Samsung Galaxy A50 versão de 128GB de armazenamento e 4GB de RAM, desbloqueado a todas as redes.",
+   "O telemóvel encontra-se em estado impecável, rigorosamente sem riscos no ecrã ou na traseira, sempre usado com capa e película. A bateria mantém uma excelente autonomia para o dia a dia."
+  ],
+  "fotos": [
+   "assets/catalogo/inf-019-1-dznyht.webp"
+  ],
+  "software": "Android",
+  "bateria": "Ótimo estado",
+  "acessorios": "Carregador + Caixa",
+  "garantia": "6 meses",
+  "disponibilidade": "Imediata",
+  "entrega": "Em mão",
+  "estadoNota": "Irrepreensível",
+  "en": {
+   "titulo": "Samsung Galaxy A50 128GB (like new + original box)",
+   "specs": [
+    "Samsung Galaxy A50 version of 128GB of storage and 4GB of RAM, unlocked to all networks.",
+    "The mobile phone is in impeccable condition, strictly without scratches on the screen or on the back, always used with a cover and film. The battery maintains excellent autonomy for everyday life."
+   ]
+  },
+  "es": {
+   "titulo": "Samsung Galaxy A50 128GB (como nuevo + caja original)",
+   "specs": [
+    "La versión Samsung Galaxy A50 de 128 GB de almacenamiento y 4 GB de RAM, desbloqueada a todas las redes.",
+    "El teléfono móvil está en impecable estado, estrictamente sin arañazos en la pantalla o en la parte posterior, siempre usado con tapa y película. La batería mantiene una excelente autonomía para la vida cotidiana."
+   ]
+  },
+  "fr": {
+   "titulo": "Samsung Galaxy A50 128 Go (Como Neuf + Boîte D’origine)",
+   "specs": [
+    "Samsung Galaxy A50 versão de 128 Go de armazenamento et 4 Go de RAM, desbloqueado a todas as redes.",
+    "O telemóvel encontra-se em estado impecável, rigorosamente sans riscos no écran ou na traseira, sempre d’occasion avec capa et película. A batterie mantém uma excelente autonomia para o dia a dia."
+   ]
+  }
+ },
+ {
   "ref": "INF-018",
   "cat": "livros",
   "estado": "usado",
@@ -9,7 +53,7 @@ window.CATALOGO_ARTIGOS=[
   "preco": 10,
   "disp": "disponivel",
   "specs": [
-   "Vendo livro introdutório de programação web: JavaScript In No Time, escrito por Elmar Dellwig. Um guia prático e direto para aprender os fundamentos da linguagem JavaScript, manipulação de páginas HTML, variáveis, funções e interatividade básica na web.",
+   "Livro introdutório de programação web: JavaScript In No Time, escrito por Elmar Dellwig. Um guia prático e direto para aprender os fundamentos da linguagem JavaScript, manipulação de páginas HTML, variáveis, funções e interatividade básica na web.",
    "Detalhes do livro:",
    "• Autor: Elmar Dellwig",
    "• Editora: Markt+Technik / Pearson",
@@ -22,7 +66,7 @@ window.CATALOGO_ARTIGOS=[
   "en": {
    "titulo": "Book \"Javascript in No Time\" (Elmar Dellwig) - Web Programming / English",
    "specs": [
-    "I'm selling introductory web programming book: Javascript in no time, written by Elmar Dellwig. A practical and direct guide to learning the fundamentals of the JavaScript language, manipulation of HTML pages, variables, functions and basic interactivity on the web.",
+    "Introductory Web Programming Book: JavaScript in No Time, written by Elmar Dellwig. A practical and direct guide to learning the fundamentals of the JavaScript language, manipulation of HTML pages, variables, functions and basic interactivity on the web.",
     "Book details:",
     "• Author: Elmar Dellwig",
     "• Publisher: Markt+Technik / Pearson",
@@ -31,25 +75,25 @@ window.CATALOGO_ARTIGOS=[
    ]
   },
   "es": {
-   "titulo": "Libro \"JavaScript In No Time\" (Elmar Dellwig) - Programação Web / Inglês",
+   "titulo": "Libro \"JavaScript in No Time\" (Elmar Dellwig) - Programación web / Español",
    "specs": [
-    "Vendo libro introdutório de programação web: JavaScript In No Time, escrito por Elmar Dellwig. Um guia prático y direto para aprender os fundamentos da linguagem JavaScript, manipulação de páginas HTML, variáveis, funções y interatividade básica na web.",
-    "Detalhes do libro:",
+    "Libro introductorio de programación web: JavaScript en ningún momento, escrito por Elmar Dellwig. Una guía práctica y directa para aprender los fundamentos del lenguaje JavaScript, manipulación de páginas HTML, variables, funciones e interactividad básica en la web.",
+    "Detalles del libro:",
     "• Autor: Elmar Dellwig",
-    "• Editora: Markt+Technik / Pearson",
-    "• Idioma: Inglês",
-    "• Estado: Bom estado"
+    "• Editor: Markt+Technik / Pearson",
+    "• Idioma: Inglés",
+    "• Condición: Buen estado"
    ]
   },
   "fr": {
-   "titulo": "Livre \"JavaScript In No Time\" (Elmar Dellwig) - Programação Web / Inglês",
+   "titulo": "Livre \"JavaScript in No Time\" (Elmar Dellwig) - Programmation Web / Français",
    "specs": [
-    "Vendo livre introdutório de programação web: JavaScript In No Time, escrito por Elmar Dellwig. Um guia prático et direto para aprender os fundamentos da linguagem JavaScript, manipulação de páginas HTML, variáveis, funções et interatividade básica na web.",
-    "Detalhes do livre:",
-    "• Autor: Elmar Dellwig",
-    "• Editora: Markt+Technik / Pearson",
-    "• Idioma: Inglês",
-    "• Estado: Bom estado"
+    "Livre de programmation Web d'introduction : JavaScript in No Time, écrit par Elmar Dellwig. Un guide pratique et direct pour apprendre les principes fondamentaux du langage JavaScript, la manipulation des pages HTML, les variables, les fonctions et l'interactivité de base sur le Web.",
+    "Détails du livre :",
+    "• Auteur : Elmar Dellwig",
+    "• Éditeur : Markt+Technik / Pearson",
+    "• Langue : anglais",
+    "• État : bon état"
    ]
   }
  },
@@ -188,7 +232,7 @@ window.CATALOGO_ARTIGOS=[
   "preco": 5,
   "disp": "disponivel",
   "specs": [
-   "guia oficial de aprendizagem prática da Microsoft Press: Microsoft Dynamics CRM 4.0 Step by Step, ideal para compreender a arquitetura, gestão de clientes, campanhas, relatórios e processos de negócio em sistemas CRM da Microsoft.",
+   "Guia oficial de aprendizagem prática da Microsoft Press: Microsoft Dynamics CRM 4.0 Step by Step, ideal para compreender a arquitetura, gestão de clientes, campanhas, relatórios e processos de negócio em sistemas CRM da Microsoft.",
    "Detalhes do livro:",
    "• Autores: Mike Snyder, Jim Steger, Kara O'Brien e Brendan Landers",
    "• Editora: Microsoft Press (2008)",
@@ -202,31 +246,31 @@ window.CATALOGO_ARTIGOS=[
    "assets/catalogo/inf-014-1-3mdbo2.webp"
   ],
   "en": {
-   "titulo": "Microsoft Dynamics CRM 4.0 Step by Step (Microsoft Press) - Inglês",
+   "titulo": "Microsoft Dynamics CRM 4.0 Step By Step (Microsoft Press) - English",
    "specs": [
-    "guia oficial de aprendizagem prática da Microsoft Press: Microsoft Dynamics CRM 4.0 Step by Step, ideal para compreender a arquitetura, gestão de clientes, campanhas, relatórios and processos de negócio em sistemas CRM da Microsoft.",
-    "Detalhes do book:",
-    "• Autores: Mike Snyder, Jim Steger, Kara O'Brien and Brendan Landers",
-    "• Editora: Microsoft Press (2008)",
-    "• Idioma: Inglês",
-    "• Páginas: 480 páginas",
+    "Microsoft Press Practical Learning Guide: Microsoft Dynamics CRM 4.0 Step by Step, ideal for understanding architecture, customer management, campaigns, reports and business processes in Microsoft CRM systems.",
+    "Book details:",
+    "• Authors: Mike Snyder, Jim Steger, Kara O'Brien and Brendan Landers",
+    "• Publisher: Microsoft Press (2008)",
+    "• Language: English",
+    "• Pages: 480 pages",
     "• ISBN-13: 978-0735625761",
-    "• Extras: [Inclui / Não inclui] o CD-ROM original with exercícios práticos and eBook.",
-    "• Estado: Bom estado de conservação."
+    "• Extras: [Includes/Does not include] the original CD-ROM with practical exercises and ebook.",
+    "• State: good condition."
    ]
   },
   "es": {
-   "titulo": "Microsoft Dynamics CRM 4.0 Step by Step (Microsoft Press) - Inglês",
+   "titulo": "Microsoft Dynamics CRM 4.0 paso a paso (Microsoft Press) - Español",
    "specs": [
-    "guia oficial de aprendizagem prática da Microsoft Press: Microsoft Dynamics CRM 4.0 Step by Step, ideal para compreender a arquitetura, gestão de clientes, campanhas, relatórios y processos de negócio em sistemas CRM da Microsoft.",
-    "Detalhes do libro:",
+    "Guía práctica de aprendizaje de Microsoft: Microsoft Dynamics CRM 4.0 paso a paso, ideal para comprender la arquitectura, la gestión de clientes, las campañas, los informes y los procesos de negocio en los sistemas de Microsoft CRM.",
+    "Detalles del libro:",
     "• Autores: Mike Snyder, Jim Steger, Kara O'Brien y Brendan Landers",
-    "• Editora: Microsoft Press (2008)",
-    "• Idioma: Inglês",
+    "• Editor: Microsoft Press (2008)",
+    "• Idioma: Inglés",
     "• Páginas: 480 páginas",
     "• ISBN-13: 978-0735625761",
-    "• Extras: [Inclui / Não inclui] o CD-ROM original con exercícios práticos y eBook.",
-    "• Estado: Bom estado de conservação."
+    "• Extras: [incluye/no incluye] el CD-ROM original con ejercicios prácticos y ebook.",
+    "• Estado: Buen estado."
    ]
   },
   "fr": {
@@ -522,7 +566,7 @@ window.CATALOGO_ARTIGOS=[
   "preco": 10,
   "disp": "disponivel",
   "specs": [
-   "o livro Special Edition Using ISDN, 2.ª edição, de James Y. Bryce, publicado pela Que. Está em inglês.",
+   "Livro Special Edition Using ISDN, 2.ª edição, de James Y. Bryce, publicado pela Que. Está em inglês.",
    "É uma referência completa sobre RDIS (ISDN). Explica os conceitos e a terminologia, os tipos de serviços e equipamentos, e como ligar o Windows 95 e o Windows NT a uma rede RDIS. Trata ainda do acesso à Internet e a serviços online em casa ou em pequenas empresas.",
    "É uma boa peça para quem gosta de informática retro, para colecionadores ou para quem estuda a história das telecomunicações.",
    "Estado: bom estado"
@@ -531,27 +575,27 @@ window.CATALOGO_ARTIGOS=[
    "assets/catalogo/inf-008-1-tikpcs.webp"
   ],
   "en": {
-   "titulo": "Special Edition Using ISDN (2.ª edição) – James Y. Bryce – Que, 1996",
+   "titulo": "Special Edition Using ISDN (2nd edition) – James Y. Bryce – que, 1996",
    "specs": [
-    "o book Special Edition Using ISDN, 2.ª edição, de James Y. Bryce, publicado pela Que. Está em inglês.",
-    "É uma referência completa sobre RDIS (ISDN). Explica os conceitos and a terminologia, os tipos de serviços and equipamentos, and como ligar o Windows 95 and o Windows NT a uma rede RDIS. Trata ainda do acesso à Internet and a serviços online em casa or em pequenas empresas.",
-    "É uma boa peça para quem gosta de informática retro, para colecionadores or para quem estuda a história das telecomunicações.",
-    "Estado: bom estado"
+    "Special Edition book using ISDN, 2nd edition, by James Y. Bryce, published by que. It's in English.",
+    "It is a complete reference on ISDN (ISDN). It explains the concepts and terminology, the types of services and equipment, and how to connect Windows 95 and Windows NT to an ISDN network. It also deals with internet access and online services at home or in small businesses.",
+    "It is a good piece for those who like retro computers, for collectors or for those who study the history of telecommunications.",
+    "condition: good condition"
    ]
   },
   "es": {
-   "titulo": "Special Edition Using ISDN (2.ª edição) – James Y. Bryce – Que, 1996",
+   "titulo": "Edición especial usando ISDN (2ª edición) – James Y. Bryce – Que, 1996",
    "specs": [
-    "o libro Special Edition Using ISDN, 2.ª edição, de James Y. Bryce, publicado pela Que. Está em inglês.",
-    "É uma referência completa sobre RDIS (ISDN). Explica os conceitos y a terminologia, os tipos de serviços y equipamentos, y como ligar o Windows 95 y o Windows NT a uma rede RDIS. Trata ainda do acesso à Internet y a serviços online em casa o em pequenas empresas.",
-    "É uma boa peça para quem gosta de informática retro, para colecionadores o para quem estuda a história das telecomunicações.",
-    "Estado: bom estado"
+    "Libro de edición especial usando ISDN, 2da edición, de James Y. Bryce, publicado por Que. Está en inglés.",
+    "Es una referencia completa sobre RDSI (RDSI). Explica los conceptos y la terminología, los tipos de servicios y equipos, y cómo conectar Windows 95 y Windows NT a una red ISDN. También se ocupa del acceso a Internet y los servicios en línea en el hogar o en las pequeñas empresas.",
+    "Es una buena pieza para los que les gustan las computadoras retro, para coleccionistas o para los que estudian la historia de las telecomunicaciones.",
+    "Estado: buen estado"
    ]
   },
   "fr": {
    "titulo": "Édition spéciale utilisant le RNIS (2e édition) – James Y. Bryce – Que, 1996",
    "specs": [
-    "Le livre Special Edition utilisant RNIS, 2e édition, par James Y. Bryce, publié par Que. C'est en anglais.",
+    "Livre d'édition spéciale utilisant le RNIS, 2e édition, par James Y. Bryce, publié par Que. C'est en anglais.",
     "Il s'agit d'une référence complète sur le RNIS (RNIS). Il explique les concepts et la terminologie, les types de services et d'équipements, et comment connecter Windows 95 et Windows NT à un réseau RNIS. Il s'occupe également de l'accès à Internet et des services en ligne à domicile ou dans les petites entreprises.",
     "C'est une bonne pièce pour ceux qui aiment les ordinateurs rétro, pour les collectionneurs ou pour ceux qui étudient l'histoire des télécommunications.",
     "État : bon état"
@@ -567,7 +611,23 @@ window.CATALOGO_ARTIGOS=[
   "preco": 65,
   "disp": "disponivel",
   "specs": [
-   "Livro de Informática - Using ISDN - Special Edition - The most Complete reference"
+   "smartwatch Samsung Galaxy Watch 46mm (modelo SM-R800) na versão prateada/preta, em [muito bom estado / excelente estado de conservação] e a funcionar perfeitamente.",
+   "Um dos modelos mais apreciados da Samsung pela sua construção robusta em aço inoxidável, moldura física giratória muito prática e excelente autonomia de bateria.",
+   "O que está incluído:",
+   "• Relógio Samsung Galaxy Watch 46mm (SM-R800)",
+   "• Caixa original",
+   "• Base de carregamento sem fios original",
+   "• Bracelete original + 1 bracelete extra (encaixe padrão de 22 mm, muito fácil de trocar)",
+   "Principais características:",
+   "• Ecrã Super AMOLED de 1,3\" com vidro resistente Gorilla Glass DX+",
+   "• Moldura rotativa funcional para navegação rápida nos menus",
+   "• Bateria de longa duração (472 mAh)",
+   "• GPS integrado, sensor de frequência cardíaca e monitorização de várias atividades físicas e sono",
+   "• Resistência à água até 5 ATM (50 metros) e certificação militar MIL-STD-810G",
+   "• Compatível com telemóveis Android e iOS (via app Galaxy Wearable)",
+   "Condições de venda:",
+   "• Entrega em mão na zona de [indicar zona, ex.: Cascais / Oeiras / Lisboa].",
+   "• Possibilidade de envio por correio registado (CTT) com portes a cargo do comprador após pagamento por MB Way ou transferência bancária."
   ],
   "fotos": [
    "assets/catalogo/inf-007-5-znm61a.webp",
@@ -579,19 +639,67 @@ window.CATALOGO_ARTIGOS=[
   "en": {
    "titulo": "Samsung Galaxy Watch 46mm (SM-R800) — with extra box and bracelet",
    "specs": [
-    "Computer Book - Using ISDN - Special Edition - The Most Complete Reference"
+    "Samsung Galaxy Watch Smartwatch 46mm (SM-R800 model) in the silver/black version, in [very good condition / excellent condition] and working perfectly.",
+    "One of Samsung's most appreciated models for its robust stainless steel construction, a very practical swiveling physical frame and excellent battery life.",
+    "What is included:",
+    "• Samsung Galaxy Watch 46mm watch (SM-R800)",
+    "• Original box",
+    "• Original wireless charging base",
+    "• Original bracelet + 1 extra bracelet (standard 22mm fitting, very easy to change)",
+    "Main features:",
+    "• 1.3\" Super AMOLED screen with Gorilla Glass DX+ sturdy glass",
+    "• Functional rotating frame for quick navigation in menus",
+    "• Long battery life (472 mAh)",
+    "• Integrated GPS, heart rate sensor and monitoring of various physical activities and sleep",
+    "• Water resistance up to 5 ATM (50 meters) and MIL-STD-810G military certification",
+    "• Compatible with Android and iOS mobile phones (via Galaxy Wearable App)",
+    "CONDITIONS OF SALE:",
+    "• Hand delivery in the area of [Indicate area, eg: Cascais / Oeiras / Lisbon].",
+    "• Possibility of sending by registered mail (CTT) with the charge of the buyer after payment by MB WAY or bank transfer."
    ]
   },
   "es": {
    "titulo": "Samsung Galaxy Watch 46mm (SM-R800) — con caja extra y pulsera",
    "specs": [
-    "Libro de computadoras - Uso de ISDN - Edición especial - La referencia más completa"
+    "Samsung Galaxy Watch Smartwatch 46mm (modelo SM-R800) en versión plateada/negro, en [muy buenas condiciones/excelentes condiciones] y funcionando perfectamente.",
+    "Uno de los modelos más apreciados de Samsung por su robusta construcción de acero inoxidable, un marco físico giratorio muy práctico y una excelente duración de la batería.",
+    "Lo que se incluye:",
+    "• Reloj Samsung Galaxy Watch 46mm (SM-R800)",
+    "• Caja original",
+    "• Base de carga inalámbrica original",
+    "• Pulsera original + 1 pulsera extra (ajuste estándar de 22 mm, muy fácil de cambiar)",
+    "Características principales:",
+    "• Pantalla Super AMOLED de 1.3\" con Gorilla Glass DX+ Vidrio resistente",
+    "• Marco giratorio funcional para una navegación rápida en los menús",
+    "• Batería de larga duración (472 mAh)",
+    "• GPS integrado, sensor de frecuencia cardíaca y monitoreo de diversas actividades físicas y sueño",
+    "• Resistencia al agua hasta 5 ATM (50 metros) y certificación militar MIL-STD-810G",
+    "• Compatible con teléfonos móviles Android e iOS (a través de la aplicación Galaxy Wearable)",
+    "Condiciones de venta:",
+    "• Entrega en mano en el área de [Indicar área, por ejemplo: Cascais / Oeiras / Lisboa].",
+    "• Posibilidad de envío por correo registrado (CTT) con el cargo del comprador después del pago por MB o transferencia bancaria."
    ]
   },
   "fr": {
-   "titulo": "Samsung Galaxy Watch 46mm (SM-R800) — avec boîte et bracelete extra",
+   "titulo": "Samsung Galaxy Watch 46 mm (SM-R800) — avec boîte et bracelet supplémentaires",
    "specs": [
-    "Livre de Informática - Using ISDN - Special Edition - The most Complete reference"
+    "Samsung Galaxy Watch Smartwatch 46mm (modèle SM-R800) dans la version argent/noir, en [très bon état / excellent état] et fonctionnant parfaitement.",
+    "L'un des modèles les plus appréciés de Samsung pour sa construction robuste en acier inoxydable, un cadre physique pivotant très pratique et une excellente autonomie.",
+    "Ce qui est inclus :",
+    "• Montre Samsung Galaxy 46 mm (SM-R800)",
+    "• Boîte d'origine",
+    "• Base de charge sans fil d'origine",
+    "• Bracelet d'origine + 1 bracelet supplémentaire (raccord standard de 22 mm, très facile à changer)",
+    "Principales caractéristiques :",
+    "• Écran Super AMOLED de 1,3 po avec verre Gorilla DX + verre robuste",
+    "• Cadre rotatif fonctionnel pour une navigation rapide dans les menus",
+    "• Longue durée de vie de la batterie (472 mAh)",
+    "• GPS intégré, capteur de fréquence cardiaque et surveillance des diverses activités physiques et du sommeil",
+    "• Résistance à l'eau jusqu'à 5 atm (50 mètres) et certification militaire MIL-STD-810G",
+    "• Compatible avec les téléphones mobiles Android et iOS (via l'application portable Galaxy)",
+    "Conditions de vente :",
+    "• Livraison en main dans la zone [indiquer la zone, par exemple : Cascais / Oeiras / Lisbonne].",
+    "• Possibilité d'envoyer par courrier recommandé (CTT) avec la charge de l'acheteur après paiement par MB Way ou virement bancaire."
    ]
   }
  },
