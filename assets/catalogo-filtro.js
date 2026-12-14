@@ -120,3 +120,9 @@ window.CatalogoLoja={init:function(names,buttons){grid=document.getElementById('
  buildFilters(names);this.select('todos');
  if(h&&find(h.toUpperCase()))setTimeout(function(){var el=document.getElementById(h.toLowerCase());if(el)el.scrollIntoView({block:'center'});},100);}};
 })();
+
+(function(){if(window.__tituloAbre)return;window.__tituloAbre=1;
+var st=document.createElement('style');st.textContent='#catalogo-artigos .product h2{cursor:pointer}#catalogo-artigos .product h2:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}';document.head.appendChild(st);
+document.addEventListener('click',function(e){var h=e.target.closest&&e.target.closest('#catalogo-artigos .product h2');if(!h||e.target.closest('a,button'))return;
+ var s=window.getSelection&&String(window.getSelection());if(s)return;
+ var d=h.closest('.product').querySelector('details.product-condition-details');if(d)d.open=!d.open;});})();
