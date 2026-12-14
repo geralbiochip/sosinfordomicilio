@@ -705,7 +705,7 @@ window.CATALOGO_ARTIGOS=[
  },
  {
   "ref": "INF-006",
-  "cat": "hifi",
+  "cat": "tv",
   "estado": "usado",
   "titulo": "Placa Principal / Motherboard TV Samsung UE55KU6400 (BN41-02528A)",
   "resumo": "",
@@ -751,7 +751,7 @@ window.CATALOGO_ARTIGOS=[
  },
  {
   "ref": "INF-005",
-  "cat": "hifi",
+  "cat": "tv",
   "estado": "usado",
   "titulo": "Placa Fonte de Alimentação TV Samsung BN44-00876A / L55E6_KSM",
   "resumo": "",
