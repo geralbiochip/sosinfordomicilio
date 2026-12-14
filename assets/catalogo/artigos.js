@@ -6,7 +6,7 @@ window.CATALOGO_ARTIGOS=[
   "estado": "usado",
   "titulo": "Samsung Galaxy A50 128GB (Como Novo + Caixa Original)",
   "resumo": "",
-  "preco": 180,
+  "preco": 190,
   "disp": "disponivel",
   "specs": [
    "Samsung Galaxy A50 versão de 128GB de armazenamento e 4GB de RAM, desbloqueado a todas as redes.",
