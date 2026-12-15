@@ -1,0 +1,5 @@
+.nx-coverage-card.has-map{display:grid;grid-template-columns:minmax(260px,46%) minmax(0,1fr);gap:8px 34px;align-items:center;overflow:hidden}
+.nx-coverage-card .nx-coverage-map{margin:0}
+.nx-coverage-card .nx-coverage-map img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.nx-coverage-card .nx-coverage-copy{min-width:0}
+@media(max-width:860px){.nx-coverage-card.has-map{grid-template-columns:1fr}.nx-coverage-card .nx-coverage-map{max-width:560px;margin-inline:auto}}

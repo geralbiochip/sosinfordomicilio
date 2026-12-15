@@ -1,0 +1,11 @@
+html body.nova-site .banner .nx-heading.has-art{position:relative}
+.nx-hero-art{margin:22px 0 0;width:min(100%,380px);padding:0;background:none;box-shadow:none;border:0}
+.nx-hero-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 22px 30px #02101d8c)}
+@media(min-width:1100px){
+html body.nova-site .banner .nx-heading.has-art .nx-hero-art{position:absolute;right:0;top:50%;transform:translateY(-50%);margin:0;width:420px}
+html body.nova-site .banner .nx-heading.has-art h1,html body.nova-site .banner .nx-heading.has-art .nx-overlay-content{max-width:calc(100% - 460px)!important}
+}
+@media(max-width:520px){.nx-hero-art{width:min(100%,310px)}}
+
+.servicos-apresentacao.pic-left{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+@media(max-width:900px){.servicos-apresentacao.pic-left{grid-template-columns:1fr}}

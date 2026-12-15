@@ -1,0 +1,5 @@
+.zonas-contacto .zc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,44%);gap:10px 40px;align-items:center}
+.zonas-contacto .zc-copy{min-width:0}
+.zonas-contacto .zc-map{margin:0}
+.zonas-contacto .zc-map img{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 22px #0b2d4430)}
+@media(max-width:860px){.zonas-contacto .zc-grid{grid-template-columns:1fr}.zonas-contacto .zc-map{max-width:520px;margin:6px auto 0}}
