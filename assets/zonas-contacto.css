@@ -3,3 +3,7 @@
 .zonas-contacto .zc-map{margin:0}
 .zonas-contacto .zc-map img{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 22px #0b2d4430)}
 @media(max-width:860px){.zonas-contacto .zc-grid{grid-template-columns:1fr}.zonas-contacto .zc-map{max-width:520px;margin:6px auto 0}}
+
+.zonas-contacto .zc-map img{transition:transform .45s cubic-bezier(.2,.7,.2,1);transform-origin:center;will-change:transform}
+@media(hover:hover) and (pointer:fine){.zonas-contacto .zc-map{cursor:zoom-in}.zonas-contacto .zc-map:hover img{transform:scale(1.1)}}
+@media(prefers-reduced-motion:reduce){.zonas-contacto .zc-map img{transition:none}.zonas-contacto .zc-map:hover img{transform:none}}

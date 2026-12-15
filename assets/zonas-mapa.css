@@ -3,3 +3,7 @@
 .nx-coverage-card .nx-coverage-map img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
 .nx-coverage-card .nx-coverage-copy{min-width:0}
 @media(max-width:860px){.nx-coverage-card.has-map{grid-template-columns:1fr}.nx-coverage-card .nx-coverage-map{max-width:560px;margin-inline:auto}}
+
+.nx-coverage-card .nx-coverage-map img{transition:transform .45s cubic-bezier(.2,.7,.2,1);transform-origin:center;will-change:transform}
+@media(hover:hover) and (pointer:fine){.nx-coverage-card .nx-coverage-map{cursor:zoom-in}.nx-coverage-card .nx-coverage-map:hover img{transform:scale(1.1)}}
+@media(prefers-reduced-motion:reduce){.nx-coverage-card .nx-coverage-map img{transition:none}.nx-coverage-card .nx-coverage-map:hover img{transform:none}}
