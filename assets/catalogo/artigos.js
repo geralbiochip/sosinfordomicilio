@@ -611,7 +611,7 @@ window.CATALOGO_ARTIGOS=[
   "preco": 65,
   "disp": "disponivel",
   "specs": [
-   "smartwatch Samsung Galaxy Watch 46mm (modelo SM-R800) na versão prateada/preta, em [muito bom estado / excelente estado de conservação] e a funcionar perfeitamente.",
+   "Smartwatch Samsung Galaxy Watch 46mm (modelo SM-R800) na versão prateada/preta, em [muito bom estado / excelente estado de conservação] e a funcionar perfeitamente.",
    "Um dos modelos mais apreciados da Samsung pela sua construção robusta em aço inoxidável, moldura física giratória muito prática e excelente autonomia de bateria.",
    "O que está incluído:",
    "• Relógio Samsung Galaxy Watch 46mm (SM-R800)",
