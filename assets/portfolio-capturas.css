@@ -1,0 +1,4 @@
+.portfolio-preview .pf-shotwrap{display:block;overflow:hidden;line-height:0;background:#0f1a14}
+.portfolio-preview .pf-shot{display:block;width:100%;height:auto;transition:transform .5s ease}
+.portfolio-card:hover .pf-shot{transform:scale(1.03)}
+@media(prefers-reduced-motion:reduce){.portfolio-card:hover .pf-shot{transform:none}.portfolio-preview .pf-shot{transition:none}}
