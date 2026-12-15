@@ -971,7 +971,7 @@ window.CATALOGO_ARTIGOS=[
   "titulo": "Arrancador de bateria + powerbank Ultimate Speed 12000 mAh",
   "resumo": "",
   "preco": 35,
-  "disp": "disponivel",
+  "disp": "vendido",
   "specs": [
    "Arrancador de bateria portátil (booster / jump starter) com função powerbank da Ultimate Speed, 12000 mAh — modelo UMA 12000 C4.",
    "Muito útil para arrancar o carro quando a bateria fica sem carga, sem precisar de outro veículo nem de cabos. Serve também como powerbank para carregar o telemóvel e tem lanterna LED incorporada.",
