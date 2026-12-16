@@ -1,0 +1,10 @@
+.cartaz-servico{padding:38px 0}
+.cartaz-servico .cartaz-fig{position:relative;margin:0 auto;max-width:850px;border-radius:22px;overflow:hidden;box-shadow:0 18px 44px #0b2d4440;background:#071a2b;line-height:0}
+.cartaz-servico .cartaz-fig img{display:block;width:100%;height:auto}
+.cartaz-servico .cartaz-link{position:absolute;display:block;border-radius:12px;outline-offset:2px;transition:box-shadow .2s,background .2s}
+.cartaz-servico .cartaz-link:hover,.cartaz-servico .cartaz-link:focus-visible{background:#22d3ee26;box-shadow:0 0 0 2px #22d3ee,0 0 18px #22d3ee88}
+.cartaz-servico .cartaz-link.wa{left:5.36%;top:82.80%;width:3.42%;height:6.61%}
+.cartaz-servico .cartaz-link.tel{left:9.08%;top:82.80%;width:18.45%;height:7.14%}
+.cartaz-servico .cartaz-link.site{left:29.76%;top:82.54%;width:19.35%;height:6.61%}
+.cartaz-servico .cartaz-link.cta{left:29.91%;top:89.68%;width:23.36%;height:5.29%}
+@media(max-width:700px){.cartaz-servico{padding:24px 0}.cartaz-servico .cartaz-fig{border-radius:14px}.cartaz-servico .cartaz-link{display:none}}
