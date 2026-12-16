@@ -1,7 +1,7 @@
 body.modern-site .banner img.banner-image{content:url("banner-pc-leds-animado.webp")!important;width:100%!important;height:auto!important;object-fit:contain!important;transform:none!important}
 body.modern-site .banner img.banner-image.pc-motion-paused{content:url("banner-pc-leds-estatico.jpg")!important}
 .pc-motion-controls{grid-column:1/-1;display:flex;justify-content:flex-end;margin-top:8px}
-.pc-motion-toggle{font:inherit;font-size:16px;padding:10px 16px;border:1px solid #8eacc4;border-radius:8px;background:#fff;color:#22384b;cursor:pointer;min-height:44px}
+.pc-motion-toggle{font:inherit;font-size:17px;padding:10px 16px;border:1px solid #8eacc4;border-radius:8px;background:#fff;color:#22384b;cursor:pointer;min-height:44px}
 .pc-motion-toggle:focus-visible{outline:3px solid #1761a8;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){body.modern-site .banner img.banner-image{content:url("banner-pc-leds-estatico.jpg")!important}}
 
@@ -16,7 +16,7 @@ body.modern-site footer>.wrap{display:grid !important;grid-template-columns:minm
 body.modern-site footer .footer-brand-column,
 body.modern-site footer .footer-contact-column,
 body.modern-site footer .footer-navigation-column{min-width:0;}
-body.modern-site footer .footer-column-title{font-size:18px;line-height:1.35;font-weight:700;margin:0 0 14px;letter-spacing:0;color:#22384b;}
+body.modern-site footer .footer-column-title{font-size:19px;line-height:1.35;font-weight:700;margin:0 0 14px;letter-spacing:0;color:#22384b;}
 body.modern-site footer p{margin:0 0 10px;}
 body.modern-site footer a[href^="mailto:"]{overflow-wrap:anywhere;}
 body.modern-site footer .brand img{max-width:100% !important;width:280px !important;height:auto !important;max-height:none !important;}
