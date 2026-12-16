@@ -406,3 +406,8 @@ html body.nova-site .history-section :is(p,figcaption){color:#0a1119}
 @media(max-width:1000px){.layout{grid-template-columns:1fr!important}.sidebar{position:static}}
 @media(max-width:520px){.product-grid{grid-template-columns:1fr 1fr;gap:12px}.product-grid .product h2{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.product-grid .product,.product-grid .product .photo img{transition:none}}
+/* texto branco em cartões escuros ao passar o rato */
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,em,small,dt,dd,figcaption,label,summary,.small,.muted){color:#fff!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(a:not(.btn):not(.sf-button),.more){color:#9ff1ea!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(a.btn,a.sf-button,button.btn){color:#fff!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover .web-number{color:#69e3da!important}

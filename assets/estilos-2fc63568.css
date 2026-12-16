@@ -396,3 +396,9 @@ body{padding-bottom:72px}
 .history-right{transform-origin:70% top}.history-last{transform-origin:right top}
 @media(max-width:1000px){.history-pair{grid-template-columns:1fr 1fr!important;max-width:620px!important}.history-last{transform-origin:left top}}
 @media(max-width:760px){.history-pair{grid-template-columns:1fr 1fr!important}}
+
+/* texto branco em cartões escuros ao passar o rato */
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,em,small,dt,dd,figcaption,label,summary,.small,.muted){color:#fff!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(a:not(.btn):not(.sf-button),.more){color:#9ff1ea!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(a.btn,a.sf-button,button.btn){color:#fff!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover .web-number{color:#69e3da!important}

@@ -397,3 +397,8 @@ html body.nova-site .history-section :is(p,figcaption){color:#0a1119}
 .history-badge{margin:0;display:flex;justify-content:center;align-items:center;background:transparent}
 .history-badge img{width:100%;max-width:400px;height:auto;display:block;background:transparent}
 @media(max-width:820px){.history-top{grid-template-columns:1fr;gap:12px}.history-badge img{max-width:260px;margin:0 auto}}
+/* texto branco em cartões escuros ao passar o rato */
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,em,small,dt,dd,figcaption,label,summary,.small,.muted){color:#fff!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(a:not(.btn):not(.sf-button),.more){color:#9ff1ea!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(a.btn,a.sf-button,button.btn){color:#fff!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover .web-number{color:#69e3da!important}

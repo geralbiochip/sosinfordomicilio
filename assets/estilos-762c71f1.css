@@ -385,3 +385,8 @@ html body.nova-site .header-qr-button,html body.nova-site .header-qr-button span
 .web-cube .f5{transform:rotateX(90deg) translateZ(50px)}.web-cube .f6{transform:rotateX(-90deg) translateZ(50px)}
 @keyframes web-cube-spin{from{transform:rotateX(-22deg) rotateY(0)}to{transform:rotateX(-22deg) rotateY(360deg)}}
 @media(max-width:1000px){.web-cube-scene{position:relative;right:auto;top:auto;margin:0 auto 10px}}
+/* texto branco em cartões escuros ao passar o rato */
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,em,small,dt,dd,figcaption,label,summary,.small,.muted){color:#fff!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(a:not(.btn):not(.sf-button),.more){color:#9ff1ea!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover :is(a.btn,a.sf-button,button.btn){color:#fff!important}
+html body.nova-site :is(.service-card,.card:not(form):not(:has(input,textarea,select)),.steps>div,.seo-content-grid>article,.remote-card,.web-feature-grid article,.web-three>*,.web-process>*):hover .web-number{color:#69e3da!important}
