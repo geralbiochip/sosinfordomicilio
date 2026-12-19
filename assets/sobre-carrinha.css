@@ -1,5 +1,5 @@
 html body .sobre-cobertura{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center;margin-top:32px}
 html body .sobre-cobertura-texto h2{margin-top:0}
-html body .sobre-carrinha{margin:0}
+html body .sobre-carrinha{margin:0;width:75%;justify-self:center}
 html body .sobre-carrinha img{display:block;width:100%;height:auto;mix-blend-mode:multiply;background:transparent}
-@media(max-width:760px){html body .sobre-cobertura{grid-template-columns:1fr;gap:16px;margin-top:24px}}
+@media(max-width:760px){html body .sobre-cobertura{grid-template-columns:1fr;gap:16px;margin-top:24px}html body .sobre-carrinha{width:75%;justify-self:center}}
