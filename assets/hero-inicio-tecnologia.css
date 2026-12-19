@@ -1,1 +1,1 @@
-html body.nova-site.nova-index .nx-integrated-hero .nx-heading.has-art .nx-hero-art{width:440px}@media(max-width:860px){.nx-hero-art{width:min(100%,340px)}}
+@media(min-width:861px){html body.nova-site.nova-index .nx-integrated-hero .nx-heading.has-art .nx-hero-art{width:400px}}@media(max-width:860px){html body.nova-site.nova-index .nx-integrated-hero .nx-heading.has-art .nx-hero-art{width:min(100%,340px)}}
