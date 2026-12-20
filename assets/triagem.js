@@ -5,7 +5,7 @@ if(!box)return;
 var passos=[].slice.call(box.querySelectorAll('[data-passo]'));
 var res=box.querySelector('[data-resultado]');
 var resumo=box.querySelector('[data-resumo]');
-var link=box.querySelector('[data-wa-link]');
+var enviar=box.querySelector('[data-enviar]');var url='';
 var tpl=box.getAttribute('data-msg');
 var num=box.getAttribute('data-wa');
 var escolhas=[];
@@ -14,7 +14,8 @@ function mostrar(i){
  res.hidden=true;
  var h=passos[i].querySelector('h3');if(h)h.focus({preventScroll:false});
 }
-function atualizar(){link.href='https://api.whatsapp.com/send?phone='+num+'&text='+encodeURIComponent(resumo.value);}
+function atualizar(){url='https://api.whatsapp.com/send?phone='+num+'&text='+encodeURIComponent(resumo.value);}
+enviar.addEventListener('click',function(){atualizar();var w=window.open(url,'_blank','noopener');if(!w){window.location.href=url;}});
 function fim(){
  passos.forEach(function(p){p.hidden=true;});
  var msg=tpl.replace('{1}',escolhas[0]).replace('{2}',escolhas[1]).replace('{3}',escolhas[2]);

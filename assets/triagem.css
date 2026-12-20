@@ -9,5 +9,6 @@ html body .triagem-resumo{margin:0 0 16px;padding:14px 16px;border-radius:12px;b
 html body .triagem-resultado .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 html body .triagem-label{display:block;margin:0 0 6px;font-size:.9rem;opacity:.8}
 html body .triagem-resumo{display:block;width:100%;box-sizing:border-box;min-height:110px;margin:0 0 16px;padding:14px 16px;border:1px solid #b9d3dc;border-radius:12px;background:#fff;color:inherit;font:inherit;line-height:1.5;resize:vertical}
-html body .triagem-resultado a[data-wa-link]{display:inline-flex!important;visibility:visible!important;opacity:1!important;align-items:center;justify-content:center}
 @media(max-width:760px){html body .triagem-box{padding:18px}html body .triagem-opcao{flex:1 1 100%;text-align:left}}
+html body .triagem-enviar{display:inline-flex!important;align-items:center;justify-content:center;visibility:visible!important;opacity:1!important;min-height:48px;padding:0 24px;border:0;border-radius:12px;background:#0a7f92;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+html body .triagem-enviar:hover,html body .triagem-enviar:focus-visible{background:#086a7b}
