@@ -14,7 +14,7 @@ function mostrar(i){
  res.hidden=true;
  var h=passos[i].querySelector('h3');if(h)h.focus({preventScroll:false});
 }
-function atualizar(){link.href='https://wa.me/'+num+'?text='+encodeURIComponent(resumo.value);}
+function atualizar(){link.href='https://api.whatsapp.com/send?phone='+num+'&text='+encodeURIComponent(resumo.value);}
 function fim(){
  passos.forEach(function(p){p.hidden=true;});
  var msg=tpl.replace('{1}',escolhas[0]).replace('{2}',escolhas[1]).replace('{3}',escolhas[2]);

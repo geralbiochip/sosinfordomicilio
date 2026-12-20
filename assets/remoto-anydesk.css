@@ -1,0 +1,8 @@
+html body .remoto-box{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding:24px}
+html body .remoto-texto{flex:1 1 320px;min-width:0}
+html body .remoto-texto h2{margin:0 0 8px}
+html body .remoto-texto p:last-child{margin-bottom:0}
+html body .remoto-acoes{flex:0 1 340px;min-width:0}
+html body .remoto-outros{margin:10px 0 8px}
+html body .remoto-outros a{display:inline-block;padding:10px 4px;min-height:24px}
+@media(max-width:760px){html body .remoto-box{padding:18px}}
