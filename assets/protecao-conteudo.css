@@ -4,3 +4,5 @@ html body input,html body textarea,html body select,html body [contenteditable="
 html body img,html body svg,html body canvas,html body video,html body picture{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none}
 html body ::selection{background:transparent}
 html body input::selection,html body textarea::selection{background:Highlight}
+html body img,html body picture,html body picture source,html body video{pointer-events:none!important}
+html body img{-webkit-user-select:none!important;user-select:none!important}

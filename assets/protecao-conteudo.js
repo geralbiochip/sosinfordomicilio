@@ -13,6 +13,14 @@ document.addEventListener('keydown',function(e){
  var k=(e.key||'').toLowerCase();
  if((k==='s'||k==='u'||k==='a'||k==='c'||k==='x')&&!inField(e.target))stop(e);
 },true);
+document.addEventListener('selectionchange',function(){
+ var s=window.getSelection&&window.getSelection();
+ if(!s||s.isCollapsed||!s.rangeCount)return;
+ var a=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentElement);
+ if(!inField(a))s.removeAllRanges();
+});
+document.addEventListener('mousedown',function(e){if(e.button===2&&!inField(e.target))stop(e);},true);
+document.addEventListener('auxclick',function(e){if(e.button===2&&!inField(e.target))stop(e);},true);
 function hardenMedia(){
  var i,v=document.getElementsByTagName('video'),m=document.getElementsByTagName('img');
  for(i=0;i<v.length;i++){v[i].setAttribute('controlslist','nodownload noplaybackrate');v[i].setAttribute('disablepictureinpicture','');v[i].setAttribute('disableremoteplayback','');}
