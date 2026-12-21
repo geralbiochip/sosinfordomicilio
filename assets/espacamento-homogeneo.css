@@ -1,0 +1,27 @@
+/* Espacamento homogeneo - escala unica (assenta em estilos-864c8032.css) */
+:root{--sp-secao:72px;--sp-titulo:32px;--sp-grelha:28px;--sp-cartao:28px;--sp-celula-y:24px;--sp-celula-x:20px;--sp-h3:12px}
+
+/* 1. Ritmo vertical entre secoes */
+html body .section:not(.zonas-inicio):not([class*="cartaz"]):not(.casa-experiencia){padding-top:var(--sp-secao);padding-bottom:var(--sp-secao)}
+html body section.section:not(.soft):not(.seo-content):not(.coverage):not([class*="cartaz"])+section.section:not(.soft):not(.seo-content):not(.coverage):not([class*="cartaz"]){padding-top:calc(var(--sp-secao)*.6)}
+
+/* 2. Titulo da seccao -> conteudo */
+html body .section>.wrap>h2,html body .seo-content h2,html body .service-reading h2,html body .web-two h2{margin-bottom:var(--sp-titulo)}
+html body .sectionhead{margin-bottom:var(--sp-titulo)}
+html body .sectionhead h2{margin-bottom:16px}
+html body .eyebrow{margin-bottom:16px}
+
+/* 3. Espaco entre cartoes e colunas */
+html body :is(.grid,.service-page-grid,.service-explain-grid,.steps,.seo-content-grid,.web-three,.web-feature-grid,.web-process,.history-compare,.portfolio-grid){gap:var(--sp-grelha)}
+
+/* 4. Dentro dos cartoes */
+html body :is(.card,form.card,.contactgrid>.card){padding:var(--sp-cartao)}
+html body .card-link{padding:var(--sp-cartao)}
+html body :is(.steps>div,.seo-content-grid>article,.web-feature-grid article,.web-process article){padding:var(--sp-celula-y) var(--sp-celula-x) var(--sp-celula-y)}
+html body :is(.seo-content h3,.steps h3,.web-feature-grid h3,.service-explain-grid h3,.web-three h3,.card h3){margin:0 0 var(--sp-h3)}
+html body .web-process h3{margin:var(--sp-h3) 0}
+html body .faq-assistencia-list{margin-top:var(--sp-titulo);gap:12px}
+
+@media(max-width:760px){
+:root{--sp-secao:48px;--sp-titulo:24px;--sp-grelha:20px;--sp-cartao:22px;--sp-celula-y:20px;--sp-celula-x:18px}
+}
