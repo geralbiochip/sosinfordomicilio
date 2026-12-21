@@ -1,4 +1,3 @@
-html body.nova-site main .sobre-mascote,html body.nova-site .sobre-mascote{width:113px!important;min-width:0!important;max-width:113px!important;flex:0 0 113px!important;height:auto!important}
-html body.nova-site main .sobre-mascote.sobre-mascote-nos,html body.nova-site .sobre-mascote.sobre-mascote-nos{width:98px!important;max-width:98px!important;flex:0 0 98px!important}
-html body.nova-site main .sobre-mascote img,html body.nova-site .sobre-mascote img{display:block;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important}
-@media(max-width:760px){html body.nova-site main .sobre-mascote,html body.nova-site .sobre-mascote{width:83px!important;max-width:83px!important;flex:0 0 83px!important}html body.nova-site main .sobre-mascote.sobre-mascote-nos,html body.nova-site .sobre-mascote.sobre-mascote-nos{width:75px!important;max-width:75px!important;flex:0 0 75px!important}}
+html body :is(.sobre-mascote,.sobre-mascote.sobre-mascote-nos,.mascote-como,.mascote-contacto){width:190px!important;max-width:100%!important;flex:0 0 auto!important}
+html body :is(.sobre-mascote,.mascote-como,.mascote-contacto) img{width:100%!important;height:auto!important}
+@media(max-width:760px){html body :is(.sobre-mascote,.sobre-mascote.sobre-mascote-nos,.mascote-como,.mascote-contacto){width:140px!important}}
